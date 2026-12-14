@@ -1,0 +1,4918 @@
+{
+  "SW": [
+    [
+      "多少？",
+      "Berapa?"
+    ],
+    [
+      "這個價錢多少？",
+      "Ini harganya berapa?",
+      [
+        "Berapa harganya ini?"
+      ]
+    ],
+    [
+      "費用多少？（用 tarif）",
+      "Tarifnya berapa?"
+    ],
+    [
+      "可以減（價）嗎？",
+      "Bisa kurang?"
+    ],
+    [
+      "如果我買兩個，可以便宜點嗎？",
+      "Bisa murah kalau saya beli dua?"
+    ],
+    [
+      "這多少錢，先生？",
+      "Ini harganya berapa, Pak?"
+    ],
+    [
+      "可以減一點嗎，先生？",
+      "Bisa kurang sedikit, Pak?"
+    ],
+    [
+      "可以，一點點。",
+      "Bisa, sedikit.",
+      [
+        "Ya, bisa, sedikit."
+      ]
+    ],
+    [
+      "如果買兩個，多少？",
+      "Kalau beli dua, berapa?"
+    ],
+    [
+      "我給你四萬五千印尼盾。",
+      "Saya kasih empat puluh lima ribu rupiah."
+    ],
+    [
+      "我要換錢。",
+      "Saya mau tukar uang."
+    ],
+    [
+      "我可以在哪裡換錢？",
+      "Saya bisa tukar uang di mana?"
+    ],
+    [
+      "你可以在換匯處換錢。",
+      "Kamu bisa tukar di tempat tukar uang."
+    ],
+    [
+      "今天匯率多少？",
+      "Berapa kursnya hari ini?",
+      [
+        "Kursnya berapa hari ini?"
+      ]
+    ],
+    [
+      "匯率是 9,500 印尼盾。",
+      "Kursnya sembilan ribu lima ratus rupiah."
+    ],
+    [
+      "我要找最好的匯率。",
+      "Saya mau cari kurs yang paling bagus."
+    ],
+    [
+      "在市區的匯率比較好。",
+      "Kurs di kota lebih baik."
+    ],
+    [
+      "哪裡有最好的匯率？",
+      "Di mana kurs yang paling bagus?"
+    ],
+    [
+      "這裡的匯率最好。",
+      "Kurs di sini paling bagus."
+    ],
+    [
+      "這裡的匯率比較好。",
+      "Kurs di sini lebih bagus."
+    ],
+    [
+      "搭什麼（車）？",
+      "Naik apa?"
+    ],
+    [
+      "我走路去上學。",
+      "Saya jalan kaki ke sekolah."
+    ],
+    [
+      "你可以走路去那裡。",
+      "Kamu bisa jalan kaki ke sana."
+    ],
+    [
+      "如果要去萬隆，應該搭什麼車？",
+      "Kalau mau ke Bandung, harus naik apa?"
+    ],
+    [
+      "您可以搭火車。",
+      "Ibu bisa naik kereta api."
+    ],
+    [
+      "從這裡到萬隆，搭火車要多久？",
+      "Dari sini ke Bandung naik kereta api berapa lama?"
+    ],
+    [
+      "兩個小時。",
+      "Dua jam."
+    ],
+    [
+      "車票多少錢，先生？",
+      "Ongkosnya berapa, Pak?"
+    ],
+    [
+      "如果去萬隆，搭火車比較舒適。",
+      "Kalau ke Bandung, naik kereta api lebih nyaman."
+    ],
+    [
+      "往哪裡走？",
+      "Lewat mana?"
+    ],
+    [
+      "不好意思，如果要去銀行，往哪裡走？",
+      "Permisi, kalau mau ke bank, lewat mana?"
+    ],
+    [
+      "直走到十字路口，左轉。",
+      "Jalan lurus sampai perempatan, belok kiri."
+    ],
+    [
+      "直走到十字路口，右轉。",
+      "Jalan lurus sampai perempatan, belok kanan."
+    ],
+    [
+      "直走到三叉路口，右轉。",
+      "Jalan lurus sampai pertigaan, belok kanan."
+    ],
+    [
+      "警察局在左邊。",
+      "Kantor polisi ada di sebelah kiri."
+    ],
+    [
+      "太陽飯店在右邊。",
+      "Hotel Matahari ada di sebelah kanan."
+    ],
+    [
+      "銀行在左邊。",
+      "Bank ada di sebelah kiri."
+    ],
+    [
+      "在房子的上面",
+      "di atas rumah"
+    ],
+    [
+      "在路的對面",
+      "di seberang jalan"
+    ],
+    [
+      "不好意思，先生。",
+      "Permisi, Pak."
+    ],
+    [
+      "有什麼我可以幫忙的嗎？",
+      "Apa yang bisa saya bantu?"
+    ],
+    [
+      "有什麼可以幫忙的嗎？（用 dibantu）",
+      "Apa yang bisa dibantu?"
+    ],
+    [
+      "您為什麼來印尼？",
+      "Mengapa Anda datang ke Indonesia?",
+      [
+        "Kenapa Anda datang ke Indonesia?"
+      ]
+    ],
+    [
+      "您是為了什麼事來印尼？",
+      "Dalam rangka apa Anda datang ke Indonesia?",
+      [
+        "Ada urusan apa Anda datang ke Indonesia?"
+      ]
+    ],
+    [
+      "我來印尼是為了旅遊。",
+      "Saya datang ke Indonesia untuk berwisata."
+    ],
+    [
+      "我來印尼是為了工作。",
+      "Saya datang ke Indonesia untuk bekerja."
+    ],
+    [
+      "我來印尼是為了唸書。",
+      "Saya datang ke Indonesia untuk belajar."
+    ],
+    [
+      "我來印尼是為了拜訪親戚。",
+      "Saya datang ke Indonesia untuk mengunjungi saudara."
+    ],
+    [
+      "我來印尼是為了商務。",
+      "Saya datang ke Indonesia untuk urusan bisnis."
+    ],
+    [
+      "我來旅遊的。",
+      "Saya datang untuk berwisata."
+    ],
+    [
+      "很好，您呢？",
+      "Kabar baik. Kalau Bu?"
+    ],
+    [
+      "也很好。",
+      "Baik juga."
+    ],
+    [
+      "你為什麼來台灣？",
+      "Mengapa kamu datang ke Taiwan?",
+      [
+        "Kenapa kamu datang ke Taiwan?"
+      ]
+    ],
+    [
+      "為了賺錢。",
+      "Untuk cari uang."
+    ],
+    [
+      "你為什麼學印尼語？",
+      "Kenapa kamu belajar bahasa Indonesia?",
+      [
+        "Mengapa kamu belajar bahasa Indonesia?"
+      ]
+    ],
+    [
+      "為了去印尼旅遊。",
+      "Untuk berwisata ke Indonesia."
+    ]
+  ],
+  "U": [
+    {
+      "name": "基本句型",
+      "date": "12/3",
+      "q": [
+        [
+          "Apa ini? / Ini apa?",
+          "這是什麼？"
+        ],
+        [
+          "Apa itu? / Itu apa?",
+          "那是什麼？"
+        ],
+        [
+          "Apakah kamu orang Taiwan / Indonesia? ＝ Kamu orang Taiwan / Indonesia tidak (gak)?",
+          "你是否是台灣人／印尼人？"
+        ],
+        [
+          "Saya bukan orang Taiwan / Indonesia.",
+          "我不是台灣人／印尼人。"
+        ],
+        [
+          "tidak mau ＝ gak mau",
+          "不要"
+        ],
+        [
+          "tidak ada ＝ gak ada",
+          "沒有"
+        ]
+      ]
+    },
+    {
+      "name": "數字時間",
+      "date": "12/3",
+      "ans": true,
+      "q": [
+        [
+          "Ini berapa?",
+          "這個多少（錢）？",
+          "Ini lima ribu rupiah."
+        ],
+        [
+          "Harganya berapa?",
+          "價格多少？",
+          "Harganya dua puluh ribu rupiah."
+        ],
+        [
+          "Nomor berapa?",
+          "幾號？",
+          "Nomor tujuh."
+        ],
+        [
+          "Jam berapa sekarang?",
+          "現在幾點？",
+          "Sekarang jam sepuluh pagi."
+        ],
+        [
+          "Jam berapa kereta api berangkat?",
+          "火車幾點出發？",
+          "Kereta api berangkat jam dua siang."
+        ],
+        [
+          "Biasanya kamu bangun tidur jam berapa?",
+          "你通常幾點起床？",
+          "Biasanya saya bangun jam enam pagi."
+        ],
+        [
+          "Jam berapa pulang kerja?",
+          "幾點下班？",
+          "Saya pulang kerja jam lima sore."
+        ],
+        [
+          "Kamu di sini sudah berapa jam?",
+          "你在這裡已經幾小時？",
+          "Saya di sini sudah dua jam."
+        ],
+        [
+          "Hari ini tanggal berapa?",
+          "今天幾號？",
+          "Hari ini tanggal dua puluh enam November."
+        ],
+        [
+          "Mau ke mana nanti sore?",
+          "待會下午要去哪裡？",
+          "Nanti sore saya mau ke pasar."
+        ],
+        [
+          "Mau ke kota.",
+          "要去市區。",
+          "Mau ke mana?"
+        ],
+        [
+          "Kamu makan apa tadi pagi?",
+          "你剛才早上吃了什麼？",
+          "Tadi pagi saya makan nasi goreng."
+        ],
+        [
+          "Kapan kamu akan sampai?",
+          "你何時將會到？",
+          "Saya akan sampai besok malam."
+        ],
+        [
+          "Kapan kamu berangkat?",
+          "你何時出發？",
+          "Saya berangkat hari Senin."
+        ],
+        [
+          "Kapan kamu mau ke Indonesia?",
+          "你何時要去印尼？",
+          "Saya mau ke Indonesia bulan Desember."
+        ]
+      ]
+    },
+    {
+      "name": "交通問路",
+      "date": "12/24",
+      "q": [
+        [
+          "Biayanya berapa?",
+          "費用多少？"
+        ],
+        [
+          "Ongkosnya berapa?",
+          "車費（郵資、運費）多少？"
+        ],
+        [
+          "Bisa kurang kalau saya beli banyak?",
+          "如果我買多，可以減價嗎？"
+        ],
+        [
+          "Bisa murah sedikit?",
+          "可以便宜一點嗎？"
+        ],
+        [
+          "Berapa lama?",
+          "多久？"
+        ],
+        [
+          "Berapa jauh?",
+          "多遠？"
+        ],
+        [
+          "Dari sini ke sana naik apa?",
+          "從這裡到那裡，搭什麼？"
+        ],
+        [
+          "Kalau mau ke bandara, harus naik apa?",
+          "如果要去機場，應該搭什麼？"
+        ],
+        [
+          "Kamu bisa naik bus / kereta api / pesawat.",
+          "你可以搭巴士／火車／飛機。"
+        ],
+        [
+          "Kalau ke Bandung, naik kereta api (lebih / paling) cepat / lambat / nyaman / enak / bagus.",
+          "如果去萬隆，搭火車（比較／最）快／慢／舒適／舒服／好。"
+        ],
+        [
+          "Kalau mau ke bank, lewat mana?",
+          "如果要去銀行，經過哪裡？"
+        ],
+        [
+          "Jalan lurus.",
+          "直走。"
+        ],
+        [
+          "Belok kiri.",
+          "左轉。"
+        ],
+        [
+          "Belok kanan.",
+          "右轉。"
+        ],
+        [
+          "Bisa dibantu?",
+          "可以幫你什麼？"
+        ]
+      ]
+    },
+    {
+      "name": "生活",
+      "date": "12/24",
+      "q": [
+        [
+          "Saya pesan nasi goreng satu sama jus jeruk satu.",
+          "我點一個炒飯和一杯柳橙汁。"
+        ],
+        [
+          "Yang mana tidak pedas?",
+          "哪一個不辣？"
+        ],
+        [
+          "Saya makan sayur saja.",
+          "我只吃蔬菜。"
+        ],
+        [
+          "Gak pakai sambal ya.",
+          "不要加辣椒醬喔。"
+        ],
+        [
+          "Boleh minta sendok dan garpu?",
+          "可以要湯匙和叉子嗎？"
+        ],
+        [
+          "Minta bon.",
+          "請給我帳單。"
+        ],
+        [
+          "Tunggu sebentar.",
+          "請稍候／等一下。"
+        ],
+        [
+          "AC sudah rusak.",
+          "冷氣已經壞了。"
+        ],
+        [
+          "Ada masalah apa?",
+          "有什麼問題嗎？"
+        ],
+        [
+          "Makanan ini tidak segar.",
+          "這食物不新鮮。"
+        ],
+        [
+          "Harus bayar di mana?",
+          "應該在哪裡付錢？"
+        ],
+        [
+          "Bayar di kasir.",
+          "在收銀處支付。"
+        ],
+        [
+          "Boleh bayar pakai kartu kredit?",
+          "可以用信用卡付錢嗎？"
+        ],
+        [
+          "Bayar pakai uang tunai saja.",
+          "只能用現金付錢。"
+        ],
+        [
+          "Sedang apa? / Lagi apa?",
+          "正在做什麼？"
+        ],
+        [
+          "Mampir dulu.",
+          "先來坐坐。"
+        ],
+        [
+          "Lain kali saja.",
+          "下次好了。"
+        ],
+        [
+          "Ayo makan bareng!",
+          "來一起吃！"
+        ],
+        [
+          "Masih kenyang.",
+          "還（仍然）飽。"
+        ]
+      ]
+    },
+    {
+      "name": "旅遊課本",
+      "q": [
+        [
+          "Berapa?",
+          "多少？"
+        ],
+        [
+          "Ini harganya berapa?",
+          "這個價錢多少？"
+        ],
+        [
+          "Tarifnya berapa?",
+          "費用多少？（用 tarif）"
+        ],
+        [
+          "Bisa kurang?",
+          "可以減（價）嗎？"
+        ],
+        [
+          "Bisa murah kalau saya beli dua?",
+          "如果我買兩個，可以便宜點嗎？"
+        ],
+        [
+          "Ini harganya berapa, Pak?",
+          "這多少錢，先生？"
+        ],
+        [
+          "Bisa kurang sedikit, Pak?",
+          "可以減一點嗎，先生？"
+        ],
+        [
+          "Bisa, sedikit.",
+          "可以，一點點。"
+        ],
+        [
+          "Kalau beli dua, berapa?",
+          "如果買兩個，多少？"
+        ],
+        [
+          "Saya kasih empat puluh lima ribu rupiah.",
+          "我給你四萬五千印尼盾。"
+        ],
+        [
+          "Saya mau tukar uang.",
+          "我要換錢。"
+        ],
+        [
+          "Saya bisa tukar uang di mana?",
+          "我可以在哪裡換錢？"
+        ],
+        [
+          "Kamu bisa tukar di tempat tukar uang.",
+          "你可以在換匯處換錢。"
+        ],
+        [
+          "Berapa kursnya hari ini?",
+          "今天匯率多少？"
+        ],
+        [
+          "Kursnya sembilan ribu lima ratus rupiah.",
+          "匯率是 9,500 印尼盾。"
+        ],
+        [
+          "Saya mau cari kurs yang paling bagus.",
+          "我要找最好的匯率。"
+        ],
+        [
+          "Kurs di kota lebih baik.",
+          "在市區的匯率比較好。"
+        ],
+        [
+          "Di mana kurs yang paling bagus?",
+          "哪裡有最好的匯率？"
+        ],
+        [
+          "Kurs di sini paling bagus.",
+          "這裡的匯率最好。"
+        ],
+        [
+          "Kurs di sini lebih bagus.",
+          "這裡的匯率比較好。"
+        ],
+        [
+          "Naik apa?",
+          "搭什麼（車）？"
+        ],
+        [
+          "Saya jalan kaki ke sekolah.",
+          "我走路去上學。"
+        ],
+        [
+          "Kamu bisa jalan kaki ke sana.",
+          "你可以走路去那裡。"
+        ],
+        [
+          "Kalau mau ke Bandung, harus naik apa?",
+          "如果要去萬隆，應該搭什麼車？"
+        ],
+        [
+          "Ibu bisa naik kereta api.",
+          "您可以搭火車。"
+        ],
+        [
+          "Dari sini ke Bandung naik kereta api berapa lama?",
+          "從這裡到萬隆，搭火車要多久？"
+        ],
+        [
+          "Dua jam.",
+          "兩個小時。"
+        ],
+        [
+          "Ongkosnya berapa, Pak?",
+          "車票多少錢，先生？"
+        ],
+        [
+          "Kalau ke Bandung, naik kereta api lebih nyaman.",
+          "如果去萬隆，搭火車比較舒適。"
+        ],
+        [
+          "Lewat mana?",
+          "往哪裡走？"
+        ],
+        [
+          "Permisi, kalau mau ke bank, lewat mana?",
+          "不好意思，如果要去銀行，往哪裡走？"
+        ],
+        [
+          "Jalan lurus sampai perempatan, belok kiri.",
+          "直走到十字路口，左轉。"
+        ],
+        [
+          "Jalan lurus sampai perempatan, belok kanan.",
+          "直走到十字路口，右轉。"
+        ],
+        [
+          "Jalan lurus sampai pertigaan, belok kanan.",
+          "直走到三叉路口，右轉。"
+        ],
+        [
+          "Kantor polisi ada di sebelah kiri.",
+          "警察局在左邊。"
+        ],
+        [
+          "Hotel Matahari ada di sebelah kanan.",
+          "太陽飯店在右邊。"
+        ],
+        [
+          "Bank ada di sebelah kiri.",
+          "銀行在左邊。"
+        ],
+        [
+          "di atas rumah",
+          "在房子的上面"
+        ],
+        [
+          "di seberang jalan",
+          "在路的對面"
+        ],
+        [
+          "Permisi, Pak.",
+          "不好意思，先生。"
+        ],
+        [
+          "Apa yang bisa saya bantu?",
+          "有什麼我可以幫忙的嗎？"
+        ],
+        [
+          "Apa yang bisa dibantu?",
+          "有什麼可以幫忙的嗎？（用 dibantu）"
+        ],
+        [
+          "Mengapa Anda datang ke Indonesia?",
+          "您為什麼來印尼？"
+        ],
+        [
+          "Dalam rangka apa Anda datang ke Indonesia?",
+          "您是為了什麼事來印尼？"
+        ],
+        [
+          "Saya datang ke Indonesia untuk berwisata.",
+          "我來印尼是為了旅遊。"
+        ],
+        [
+          "Saya datang ke Indonesia untuk bekerja.",
+          "我來印尼是為了工作。"
+        ],
+        [
+          "Saya datang ke Indonesia untuk belajar.",
+          "我來印尼是為了唸書。"
+        ],
+        [
+          "Saya datang ke Indonesia untuk mengunjungi saudara.",
+          "我來印尼是為了拜訪親戚。"
+        ],
+        [
+          "Saya datang ke Indonesia untuk urusan bisnis.",
+          "我來印尼是為了商務。"
+        ],
+        [
+          "Saya datang untuk berwisata.",
+          "我來旅遊的。"
+        ],
+        [
+          "Kabar baik. Kalau Bu?",
+          "很好，您呢？"
+        ],
+        [
+          "Baik juga.",
+          "也很好。"
+        ],
+        [
+          "Mengapa kamu datang ke Taiwan?",
+          "你為什麼來台灣？"
+        ],
+        [
+          "Untuk cari uang.",
+          "為了賺錢。"
+        ],
+        [
+          "Kenapa kamu belajar bahasa Indonesia?",
+          "你為什麼學印尼語？"
+        ],
+        [
+          "Untuk berwisata ke Indonesia.",
+          "為了去印尼旅遊。"
+        ]
+      ]
+    },
+    {
+      "name": "單字",
+      "words": true,
+      "q": []
+    }
+  ],
+  "F": {
+    "b": "基本",
+    "n": "數字時間",
+    "t": "交通問路",
+    "l": "生活",
+    "c": "課堂筆記",
+    "w": "旅遊課本 W14"
+  },
+  "EXAM": {
+    "b": "12/3",
+    "n": "12/3",
+    "t": "12/24",
+    "l": "12/24"
+  },
+  "W": [
+    {
+      "f": "b",
+      "h": "人稱代名詞",
+      "w": [
+        [
+          "saya",
+          "我",
+          "代"
+        ],
+        [
+          "aku",
+          "我（口語，對熟人）",
+          "代"
+        ],
+        [
+          "kamu",
+          "你",
+          "代"
+        ],
+        [
+          "dia",
+          "他／她",
+          "代"
+        ],
+        [
+          "kita",
+          "我們（包含聽話的人）",
+          "代"
+        ],
+        [
+          "kami",
+          "我們（不包含聽話的人）",
+          "代"
+        ],
+        [
+          "kalian",
+          "你們",
+          "代"
+        ],
+        [
+          "mereka",
+          "他們",
+          "代"
+        ]
+      ]
+    },
+    {
+      "f": "b",
+      "h": "食物",
+      "w": [
+        [
+          "nasi",
+          "飯",
+          "名"
+        ],
+        [
+          "nasi goreng",
+          "炒飯",
+          "名"
+        ],
+        [
+          "mi / mie",
+          "麵",
+          "名"
+        ],
+        [
+          "bakso",
+          "肉丸",
+          "名"
+        ],
+        [
+          "tahu",
+          "豆腐；知道（動詞）",
+          "名"
+        ],
+        [
+          "tempe",
+          "天貝（黃豆餅）",
+          "名"
+        ],
+        [
+          "sayur",
+          "蔬菜",
+          "名"
+        ],
+        [
+          "ayam",
+          "雞",
+          "名"
+        ],
+        [
+          "sambal",
+          "辣椒醬",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "b",
+      "h": "飲料",
+      "w": [
+        [
+          "es teh",
+          "冰茶",
+          "名"
+        ],
+        [
+          "kopi panas",
+          "熱咖啡",
+          "名"
+        ],
+        [
+          "susu",
+          "牛奶",
+          "名"
+        ],
+        [
+          "jus jeruk",
+          "柳橙汁",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "b",
+      "h": "人・物・地方",
+      "w": [
+        [
+          "baju",
+          "衣服",
+          "名"
+        ],
+        [
+          "mobil",
+          "車",
+          "名"
+        ],
+        [
+          "kereta api",
+          "火車",
+          "名"
+        ],
+        [
+          "rumah",
+          "屋子／家",
+          "名"
+        ],
+        [
+          "rumah makan",
+          "餐廳",
+          "名"
+        ],
+        [
+          "rumah sakit",
+          "醫院",
+          "名"
+        ],
+        [
+          "ayah",
+          "爸爸",
+          "名"
+        ],
+        [
+          "ibu",
+          "媽媽；女士（Ms.）",
+          "名"
+        ],
+        [
+          "orang tua",
+          "老人／父母",
+          "名"
+        ],
+        [
+          "orang asing",
+          "外國人",
+          "名"
+        ],
+        [
+          "pintu",
+          "門",
+          "名"
+        ],
+        [
+          "uang",
+          "錢",
+          "名"
+        ],
+        [
+          "buku",
+          "書",
+          "名"
+        ],
+        [
+          "kamus",
+          "字典",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "b",
+      "h": "形容詞",
+      "w": [
+        [
+          "enak",
+          "好吃的、美味",
+          "形"
+        ],
+        [
+          "cantik",
+          "美麗的",
+          "形"
+        ]
+      ]
+    },
+    {
+      "f": "b",
+      "h": "句型關鍵字",
+      "w": [
+        [
+          "apa",
+          "什麼",
+          "疑"
+        ],
+        [
+          "ini",
+          "這、這個（放在名詞後：buku ini 這本書）",
+          "代"
+        ],
+        [
+          "itu",
+          "那、那個（放在名詞後：buku itu 那本書）",
+          "代"
+        ],
+        [
+          "apakah",
+          "是否（放句首，變成是非問句）",
+          "疑"
+        ],
+        [
+          "orang",
+          "人",
+          "名"
+        ],
+        [
+          "tidak",
+          "不",
+          "副"
+        ],
+        [
+          "gak",
+          "不（＝tidak）",
+          "口"
+        ],
+        [
+          "bukan",
+          "不是（否定名詞）",
+          "副"
+        ],
+        [
+          "mau",
+          "要、想要",
+          "動"
+        ],
+        [
+          "ada",
+          "有",
+          "動"
+        ]
+      ]
+    },
+    {
+      "f": "n",
+      "h": "需拼讀單字",
+      "w": [
+        [
+          "pertama",
+          "第一",
+          "數"
+        ],
+        [
+          "kedua",
+          "第二",
+          "數"
+        ],
+        [
+          "setengah",
+          "一半",
+          "數"
+        ],
+        [
+          "anak",
+          "小孩",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "n",
+      "h": "日・週・月・年",
+      "w": [
+        [
+          "hari",
+          "日子、天",
+          "名"
+        ],
+        [
+          "tanggal",
+          "日期",
+          "名"
+        ],
+        [
+          "minggu",
+          "週",
+          "名"
+        ],
+        [
+          "bulan",
+          "月",
+          "名"
+        ],
+        [
+          "tahun",
+          "年、歲",
+          "名"
+        ],
+        [
+          "minggu ini",
+          "這星期",
+          "副"
+        ],
+        [
+          "bulan lalu",
+          "上個月",
+          "副"
+        ],
+        [
+          "tahun depan",
+          "明年",
+          "副"
+        ],
+        [
+          "hari ini",
+          "今天",
+          "副"
+        ],
+        [
+          "besok",
+          "明天",
+          "副"
+        ],
+        [
+          "kemarin",
+          "昨天",
+          "副"
+        ]
+      ]
+    },
+    {
+      "f": "n",
+      "h": "時間副詞",
+      "w": [
+        [
+          "tadi",
+          "剛才",
+          "副"
+        ],
+        [
+          "sekarang",
+          "現在",
+          "副"
+        ],
+        [
+          "nanti",
+          "待會",
+          "副"
+        ],
+        [
+          "baru",
+          "才剛、新",
+          "副"
+        ],
+        [
+          "sebentar",
+          "等一下、一陣子",
+          "副"
+        ],
+        [
+          "lagi",
+          "再、（正在）",
+          "副"
+        ],
+        [
+          "biasanya",
+          "通常",
+          "副"
+        ],
+        [
+          "kira-kira",
+          "差不多",
+          "副"
+        ]
+      ]
+    },
+    {
+      "f": "n",
+      "h": "必考句型裡的字",
+      "w": [
+        [
+          "berapa",
+          "多少、幾",
+          "疑"
+        ],
+        [
+          "jam",
+          "點鐘；小時",
+          "名"
+        ],
+        [
+          "nomor",
+          "號碼",
+          "名"
+        ],
+        [
+          "harga",
+          "價格",
+          "名"
+        ],
+        [
+          "berangkat",
+          "出發",
+          "動"
+        ],
+        [
+          "bangun tidur",
+          "起床",
+          "動"
+        ],
+        [
+          "pulang",
+          "回（家）",
+          "動"
+        ],
+        [
+          "kerja",
+          "工作",
+          "動"
+        ],
+        [
+          "sudah",
+          "已經",
+          "副"
+        ],
+        [
+          "kapan",
+          "何時",
+          "疑"
+        ],
+        [
+          "akan",
+          "將會",
+          "副"
+        ],
+        [
+          "sampai",
+          "到達",
+          "動"
+        ],
+        [
+          "kota",
+          "市區、城市",
+          "名"
+        ],
+        [
+          "pagi",
+          "早上",
+          "名"
+        ],
+        [
+          "sore",
+          "下午（約 3–6 點）",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "n",
+      "h": "星期",
+      "sup": 1,
+      "w": [
+        [
+          "Senin",
+          "星期一",
+          "名"
+        ],
+        [
+          "Selasa",
+          "星期二",
+          "名"
+        ],
+        [
+          "Rabu",
+          "星期三",
+          "名"
+        ],
+        [
+          "Kamis",
+          "星期四",
+          "名"
+        ],
+        [
+          "Jumat",
+          "星期五",
+          "名"
+        ],
+        [
+          "Sabtu",
+          "星期六",
+          "名"
+        ],
+        [
+          "Minggu",
+          "星期日（大寫；小寫 minggu＝週）",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "n",
+      "h": "月份",
+      "sup": 1,
+      "w": [
+        [
+          "Januari",
+          "一月",
+          "名"
+        ],
+        [
+          "Februari",
+          "二月",
+          "名"
+        ],
+        [
+          "Maret",
+          "三月",
+          "名"
+        ],
+        [
+          "April",
+          "四月",
+          "名"
+        ],
+        [
+          "Mei",
+          "五月",
+          "名"
+        ],
+        [
+          "Juni",
+          "六月",
+          "名"
+        ],
+        [
+          "Juli",
+          "七月",
+          "名"
+        ],
+        [
+          "Agustus",
+          "八月",
+          "名"
+        ],
+        [
+          "September",
+          "九月",
+          "名"
+        ],
+        [
+          "Oktober",
+          "十月",
+          "名"
+        ],
+        [
+          "November",
+          "十一月",
+          "名"
+        ],
+        [
+          "Desember",
+          "十二月",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "n",
+      "h": "數字",
+      "sup": 1,
+      "w": [
+        [
+          "nol",
+          "0",
+          "數"
+        ],
+        [
+          "satu",
+          "1",
+          "數"
+        ],
+        [
+          "dua",
+          "2",
+          "數"
+        ],
+        [
+          "tiga",
+          "3",
+          "數"
+        ],
+        [
+          "empat",
+          "4",
+          "數"
+        ],
+        [
+          "lima",
+          "5",
+          "數"
+        ],
+        [
+          "enam",
+          "6",
+          "數"
+        ],
+        [
+          "tujuh",
+          "7",
+          "數"
+        ],
+        [
+          "delapan",
+          "8",
+          "數"
+        ],
+        [
+          "sembilan",
+          "9",
+          "數"
+        ],
+        [
+          "sepuluh",
+          "10",
+          "數"
+        ],
+        [
+          "sebelas",
+          "11",
+          "數"
+        ],
+        [
+          "dua belas",
+          "12",
+          "數"
+        ],
+        [
+          "tiga belas",
+          "13",
+          "數"
+        ],
+        [
+          "empat belas",
+          "14",
+          "數"
+        ],
+        [
+          "lima belas",
+          "15",
+          "數"
+        ],
+        [
+          "enam belas",
+          "16",
+          "數"
+        ],
+        [
+          "tujuh belas",
+          "17",
+          "數"
+        ],
+        [
+          "delapan belas",
+          "18",
+          "數"
+        ],
+        [
+          "sembilan belas",
+          "19",
+          "數"
+        ],
+        [
+          "dua puluh",
+          "20",
+          "數"
+        ],
+        [
+          "seratus",
+          "100",
+          "數"
+        ],
+        [
+          "seribu",
+          "1,000",
+          "數"
+        ],
+        [
+          "sejuta",
+          "1,000,000",
+          "數"
+        ]
+      ]
+    },
+    {
+      "f": "t",
+      "h": "問價・殺價",
+      "w": [
+        [
+          "harga",
+          "價格",
+          "名"
+        ],
+        [
+          "-nya",
+          "它的、那個（接在名詞後，指特定的那個）",
+          "詞尾"
+        ],
+        [
+          "biaya",
+          "費用",
+          "名"
+        ],
+        [
+          "ongkos",
+          "車費、運費、郵資",
+          "名"
+        ],
+        [
+          "berapa",
+          "多少、幾",
+          "疑"
+        ],
+        [
+          "bisa",
+          "可以、能夠",
+          "動"
+        ],
+        [
+          "kurang",
+          "少；（殺價時）算少一點",
+          "形"
+        ],
+        [
+          "kalau",
+          "如果",
+          "連"
+        ],
+        [
+          "beli",
+          "買",
+          "動"
+        ],
+        [
+          "banyak",
+          "多",
+          "形"
+        ],
+        [
+          "murah",
+          "便宜",
+          "形"
+        ],
+        [
+          "sedikit",
+          "一點、少許",
+          "副"
+        ]
+      ]
+    },
+    {
+      "f": "t",
+      "h": "時間・距離・交通",
+      "w": [
+        [
+          "lama",
+          "久",
+          "形"
+        ],
+        [
+          "jauh",
+          "遠",
+          "形"
+        ],
+        [
+          "dari",
+          "從",
+          "介"
+        ],
+        [
+          "sini",
+          "這裡",
+          "代"
+        ],
+        [
+          "sana",
+          "那裡",
+          "代"
+        ],
+        [
+          "ke",
+          "到、往",
+          "介"
+        ],
+        [
+          "naik",
+          "搭（乘）；上、上升",
+          "動"
+        ],
+        [
+          "apa",
+          "什麼",
+          "疑"
+        ],
+        [
+          "mau",
+          "要、想要",
+          "動"
+        ],
+        [
+          "bandara",
+          "機場",
+          "名"
+        ],
+        [
+          "harus",
+          "應該、必須",
+          "動"
+        ],
+        [
+          "kamu",
+          "你",
+          "代"
+        ],
+        [
+          "bus",
+          "巴士",
+          "名"
+        ],
+        [
+          "kereta api",
+          "火車",
+          "名"
+        ],
+        [
+          "pesawat",
+          "飛機",
+          "名"
+        ],
+        [
+          "Bandung",
+          "萬隆（城市名）",
+          "名"
+        ],
+        [
+          "lebih",
+          "比較、更",
+          "副"
+        ],
+        [
+          "paling",
+          "最",
+          "副"
+        ],
+        [
+          "cepat",
+          "快",
+          "形"
+        ],
+        [
+          "lambat",
+          "慢",
+          "形"
+        ],
+        [
+          "nyaman",
+          "舒適",
+          "形"
+        ],
+        [
+          "enak",
+          "舒服；（食物）好吃",
+          "形"
+        ],
+        [
+          "bagus",
+          "好、棒",
+          "形"
+        ]
+      ]
+    },
+    {
+      "f": "t",
+      "h": "問路・方向",
+      "w": [
+        [
+          "bank",
+          "銀行",
+          "名"
+        ],
+        [
+          "lewat",
+          "經過、通過",
+          "動"
+        ],
+        [
+          "mana",
+          "哪裡、哪個（di mana 在哪／ke mana 去哪／lewat mana 經哪）",
+          "疑"
+        ],
+        [
+          "jalan",
+          "走；路",
+          "動"
+        ],
+        [
+          "lurus",
+          "直",
+          "形"
+        ],
+        [
+          "belok",
+          "轉彎",
+          "動"
+        ],
+        [
+          "kiri",
+          "左",
+          "名"
+        ],
+        [
+          "kanan",
+          "右",
+          "名"
+        ],
+        [
+          "bantu",
+          "幫忙",
+          "動"
+        ],
+        [
+          "dibantu",
+          "被幫忙（di- 被動）；Bisa dibantu? 店員招呼用語",
+          "動"
+        ]
+      ]
+    },
+    {
+      "f": "l",
+      "h": "點餐",
+      "w": [
+        [
+          "saya",
+          "我",
+          "代"
+        ],
+        [
+          "pesan",
+          "點（餐）、訂",
+          "動"
+        ],
+        [
+          "nasi",
+          "飯",
+          "名"
+        ],
+        [
+          "goreng",
+          "炒、炸",
+          "動"
+        ],
+        [
+          "nasi goreng",
+          "炒飯",
+          "名"
+        ],
+        [
+          "satu",
+          "一",
+          "數"
+        ],
+        [
+          "sama",
+          "和、跟",
+          "口"
+        ],
+        [
+          "jus",
+          "果汁",
+          "名"
+        ],
+        [
+          "jeruk",
+          "柳橙、橘子",
+          "名"
+        ],
+        [
+          "yang mana",
+          "哪一個",
+          "疑"
+        ],
+        [
+          "tidak",
+          "不",
+          "副"
+        ],
+        [
+          "gak",
+          "不（＝tidak）",
+          "口"
+        ],
+        [
+          "pedas",
+          "辣",
+          "形"
+        ],
+        [
+          "makan",
+          "吃",
+          "動"
+        ],
+        [
+          "sayur",
+          "蔬菜",
+          "名"
+        ],
+        [
+          "saja",
+          "只、就好",
+          "副"
+        ],
+        [
+          "pakai",
+          "用；加（配料）",
+          "動"
+        ],
+        [
+          "sambal",
+          "辣椒醬",
+          "名"
+        ],
+        [
+          "ya",
+          "是、對；喔、好嗎（句尾語氣）",
+          "語"
+        ],
+        [
+          "boleh",
+          "可以（請求許可）",
+          "動"
+        ],
+        [
+          "minta",
+          "要、請求",
+          "動"
+        ],
+        [
+          "sendok",
+          "湯匙",
+          "名"
+        ],
+        [
+          "garpu",
+          "叉子",
+          "名"
+        ],
+        [
+          "dan",
+          "和",
+          "連"
+        ],
+        [
+          "bon",
+          "帳單",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "l",
+      "h": "狀況・抱怨",
+      "w": [
+        [
+          "tunggu",
+          "等",
+          "動"
+        ],
+        [
+          "sebentar",
+          "一下、片刻",
+          "副"
+        ],
+        [
+          "AC",
+          "冷氣（念 a-se）",
+          "名"
+        ],
+        [
+          "sudah",
+          "已經",
+          "副"
+        ],
+        [
+          "rusak",
+          "壞了",
+          "形"
+        ],
+        [
+          "ada",
+          "有",
+          "動"
+        ],
+        [
+          "masalah",
+          "問題",
+          "名"
+        ],
+        [
+          "makanan",
+          "食物",
+          "名"
+        ],
+        [
+          "ini",
+          "這、這個（放在名詞後：buku ini 這本書）",
+          "代"
+        ],
+        [
+          "segar",
+          "新鮮",
+          "形"
+        ]
+      ]
+    },
+    {
+      "f": "l",
+      "h": "付款",
+      "w": [
+        [
+          "bayar",
+          "付錢",
+          "動"
+        ],
+        [
+          "di",
+          "在",
+          "介"
+        ],
+        [
+          "kasir",
+          "收銀處；收銀員",
+          "名"
+        ],
+        [
+          "kartu kredit",
+          "信用卡",
+          "名"
+        ],
+        [
+          "uang",
+          "錢",
+          "名"
+        ],
+        [
+          "tunai",
+          "現金的",
+          "形"
+        ],
+        [
+          "uang tunai",
+          "現金",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "l",
+      "h": "寒暄・社交",
+      "w": [
+        [
+          "sedang",
+          "正在",
+          "副"
+        ],
+        [
+          "lagi",
+          "正在（＝sedang）；再",
+          "口"
+        ],
+        [
+          "mampir",
+          "順道拜訪、停留一下",
+          "動"
+        ],
+        [
+          "dulu",
+          "先",
+          "副"
+        ],
+        [
+          "lain",
+          "別的、其他",
+          "形"
+        ],
+        [
+          "kali",
+          "次",
+          "名"
+        ],
+        [
+          "lain kali",
+          "下次",
+          "副"
+        ],
+        [
+          "ayo",
+          "來吧、走吧",
+          "語"
+        ],
+        [
+          "bareng",
+          "一起（＝bersama）",
+          "口"
+        ],
+        [
+          "masih",
+          "還、仍然",
+          "副"
+        ],
+        [
+          "kenyang",
+          "飽",
+          "形"
+        ]
+      ]
+    },
+    {
+      "f": "c",
+      "h": "稱呼・代名詞",
+      "w": [
+        [
+          "Anda",
+          "您",
+          "代"
+        ],
+        [
+          "ia",
+          "他／她（＝dia）",
+          "代"
+        ],
+        [
+          "Bapak / Pak",
+          "先生（稱呼年長男性）",
+          "名"
+        ],
+        [
+          "mas",
+          "大哥（稱呼年輕男性）",
+          "名"
+        ],
+        [
+          "mbak / embak",
+          "大姊（稱呼年輕女性）",
+          "名"
+        ],
+        [
+          "tuan",
+          "先生",
+          "名"
+        ],
+        [
+          "nyonya",
+          "女士",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "c",
+      "h": "連接詞・介系詞・副詞",
+      "w": [
+        [
+          "dengan",
+          "和、跟、用",
+          "介"
+        ],
+        [
+          "lalu / kemudian",
+          "然後",
+          "連"
+        ],
+        [
+          "karena",
+          "因為",
+          "連"
+        ],
+        [
+          "soalnya",
+          "因為（口語）",
+          "口"
+        ],
+        [
+          "akhir",
+          "最後、終於",
+          "副"
+        ],
+        [
+          "atau",
+          "或、還是",
+          "連"
+        ],
+        [
+          "ingin",
+          "想要（＝mau）",
+          "動"
+        ],
+        [
+          "juga",
+          "也",
+          "副"
+        ],
+        [
+          "belum",
+          "還沒",
+          "副"
+        ],
+        [
+          "memang",
+          "的確、確實",
+          "副"
+        ]
+      ]
+    },
+    {
+      "f": "c",
+      "h": "問候・常用語",
+      "w": [
+        [
+          "Silakan",
+          "請（請用、請進）",
+          "語"
+        ],
+        [
+          "Selamat pagi",
+          "早安",
+          "語"
+        ],
+        [
+          "Selamat siang",
+          "午安（中午）",
+          "語"
+        ],
+        [
+          "Selamat sore",
+          "午安（下午）",
+          "語"
+        ],
+        [
+          "Selamat malam",
+          "晚安（晚上好）",
+          "語"
+        ],
+        [
+          "Selamat tidur",
+          "晚安（睡前）",
+          "語"
+        ],
+        [
+          "Selamat tinggal",
+          "再見（要離開的人說）",
+          "語"
+        ],
+        [
+          "Selamat jalan",
+          "再見（送行的人說）",
+          "語"
+        ],
+        [
+          "Sampai jumpa",
+          "再見（dadah）",
+          "語"
+        ],
+        [
+          "Selamat datang",
+          "歡迎",
+          "語"
+        ],
+        [
+          "Sama-sama",
+          "不客氣",
+          "語"
+        ],
+        [
+          "Terima kasih",
+          "謝謝（縮寫 mks）",
+          "語"
+        ],
+        [
+          "Tidak tahu",
+          "不知道",
+          "語"
+        ],
+        [
+          "Apa kabar?",
+          "你好嗎？",
+          "語"
+        ],
+        [
+          "Kabar baik",
+          "我很好",
+          "語"
+        ],
+        [
+          "Kalau kamu?",
+          "那你呢？",
+          "語"
+        ],
+        [
+          "Saya juga baik",
+          "我也很好",
+          "語"
+        ],
+        [
+          "Permisi",
+          "不好意思、借過",
+          "語"
+        ],
+        [
+          "(Minta) maaf",
+          "對不起",
+          "語"
+        ],
+        [
+          "Tidak apa-apa",
+          "沒關係（縮寫 gpp）",
+          "語"
+        ],
+        [
+          "Mimpi yang indah",
+          "祝你好夢",
+          "語"
+        ],
+        [
+          "Selamat ulang tahun",
+          "生日快樂",
+          "語"
+        ],
+        [
+          "Selamat tahun baru",
+          "新年快樂",
+          "語"
+        ],
+        [
+          "Selamat Hari Raya Idul Fitri",
+          "開齋節快樂",
+          "語"
+        ],
+        [
+          "Assalamualaikum",
+          "願你平安（穆斯林問候）",
+          "語"
+        ],
+        [
+          "Om swastiastu",
+          "願你平安（印度教問候）",
+          "語"
+        ],
+        [
+          "Salam kenal",
+          "很高興認識你",
+          "語"
+        ],
+        [
+          "salaman",
+          "握手",
+          "動"
+        ],
+        [
+          "Aku suka kamu",
+          "我喜歡你",
+          "語"
+        ],
+        [
+          "Aku sayang kamu",
+          "我愛你",
+          "語"
+        ],
+        [
+          "Apa saja ＝ Terserah",
+          "隨便",
+          "語"
+        ]
+      ]
+    },
+    {
+      "f": "c",
+      "h": "自我介紹・問答",
+      "w": [
+        [
+          "Nama kamu / Anda siapa?",
+          "你叫什麼名字？",
+          "語"
+        ],
+        [
+          "Nama saya …",
+          "我的名字是…",
+          "語"
+        ],
+        [
+          "umur",
+          "年紀",
+          "名"
+        ],
+        [
+          "Berapa umur …?",
+          "…幾歲？",
+          "語"
+        ],
+        [
+          "… tahun",
+          "…歲",
+          "語"
+        ],
+        [
+          "Berapa harga …?",
+          "…多少錢？",
+          "語"
+        ],
+        [
+          "siapa",
+          "誰",
+          "疑"
+        ],
+        [
+          "Dari mana …?",
+          "…從哪裡來？",
+          "語"
+        ],
+        [
+          "… tinggal di mana?",
+          "…住在哪裡？",
+          "語"
+        ],
+        [
+          "… lahir di mana?",
+          "…在哪裡出生？",
+          "語"
+        ],
+        [
+          "… orang mana?",
+          "…是哪裡人？",
+          "語"
+        ],
+        [
+          "di mana",
+          "在哪裡",
+          "疑"
+        ],
+        [
+          "ke mana",
+          "去哪裡",
+          "疑"
+        ],
+        [
+          "dari mana",
+          "從哪裡",
+          "疑"
+        ],
+        [
+          "Sudah makan belum?",
+          "吃過了嗎？",
+          "語"
+        ],
+        [
+          "Mau makan apa?",
+          "想吃什麼？",
+          "語"
+        ],
+        [
+          "Saya mau …",
+          "我想要…",
+          "語"
+        ],
+        [
+          "Apa pekerjaanmu?",
+          "你的工作是什麼？",
+          "語"
+        ],
+        [
+          "-mu",
+          "你的（接在名詞後）",
+          "詞尾"
+        ],
+        [
+          "… kerja atau kuliah?",
+          "…工作還是讀大學？",
+          "語"
+        ],
+        [
+          "kuliah",
+          "上大學、讀大學",
+          "動"
+        ],
+        [
+          "jurusan",
+          "主修、科系",
+          "名"
+        ],
+        [
+          "Sudah punya pacar belum?",
+          "有男／女朋友了嗎？",
+          "語"
+        ],
+        [
+          "Belum, masih single / jomblo",
+          "還沒，還是單身",
+          "語"
+        ],
+        [
+          "jomblo",
+          "單身（口語）",
+          "口"
+        ],
+        [
+          "Hobi kamu apa?",
+          "你的興趣是什麼？",
+          "語"
+        ],
+        [
+          "hobi",
+          "興趣",
+          "名"
+        ],
+        [
+          "Bolehkah … bareng?",
+          "可以一起…嗎？",
+          "語"
+        ]
+      ]
+    },
+    {
+      "f": "c",
+      "h": "動詞",
+      "w": [
+        [
+          "punya",
+          "有、擁有",
+          "動"
+        ],
+        [
+          "suka",
+          "喜歡",
+          "動"
+        ],
+        [
+          "minum",
+          "喝",
+          "動"
+        ],
+        [
+          "menulis",
+          "寫",
+          "動"
+        ],
+        [
+          "membaca",
+          "讀",
+          "動"
+        ],
+        [
+          "duduk",
+          "坐",
+          "動"
+        ],
+        [
+          "masuk",
+          "進入、進來",
+          "動"
+        ],
+        [
+          "bersekolah",
+          "上學",
+          "動"
+        ],
+        [
+          "cinta",
+          "愛",
+          "動"
+        ],
+        [
+          "sayang",
+          "愛、疼愛",
+          "動"
+        ],
+        [
+          "belajar",
+          "學習",
+          "動"
+        ],
+        [
+          "bicara",
+          "說話",
+          "動"
+        ],
+        [
+          "pergi",
+          "去",
+          "動"
+        ],
+        [
+          "tinggal",
+          "住（＋di 地點）；剩下（＋數量）",
+          "動"
+        ],
+        [
+          "datang",
+          "來（datang dari 從…來）",
+          "動"
+        ],
+        [
+          "berasal",
+          "來自、源自",
+          "動"
+        ],
+        [
+          "lahir",
+          "出生",
+          "動"
+        ]
+      ]
+    },
+    {
+      "f": "c",
+      "h": "休閒活動",
+      "w": [
+        [
+          "nyanyi",
+          "唱歌",
+          "動"
+        ],
+        [
+          "tari",
+          "跳舞",
+          "動"
+        ],
+        [
+          "baca buku",
+          "看書",
+          "動"
+        ],
+        [
+          "ngobrol",
+          "聊天",
+          "口"
+        ],
+        [
+          "jalan-jalan",
+          "出去玩、旅遊",
+          "動"
+        ],
+        [
+          "berwisata",
+          "旅遊",
+          "動"
+        ],
+        [
+          "nonton film",
+          "看電影",
+          "動"
+        ],
+        [
+          "main gitar",
+          "彈吉他",
+          "動"
+        ],
+        [
+          "main HP",
+          "玩手機",
+          "動"
+        ],
+        [
+          "main bola",
+          "踢球、打球",
+          "動"
+        ],
+        [
+          "belanja",
+          "購物",
+          "動"
+        ],
+        [
+          "olahraga",
+          "運動",
+          "動"
+        ],
+        [
+          "melamun",
+          "發呆",
+          "動"
+        ]
+      ]
+    },
+    {
+      "f": "c",
+      "h": "食物・飲料・調味",
+      "w": [
+        [
+          "apel",
+          "蘋果",
+          "名"
+        ],
+        [
+          "stroberi",
+          "草莓",
+          "名"
+        ],
+        [
+          "tomat",
+          "番茄",
+          "名"
+        ],
+        [
+          "pisang",
+          "香蕉",
+          "名"
+        ],
+        [
+          "air",
+          "水",
+          "名"
+        ],
+        [
+          "kopi",
+          "咖啡",
+          "名"
+        ],
+        [
+          "es teler",
+          "水果冰",
+          "名"
+        ],
+        [
+          "minuman",
+          "飲料",
+          "名"
+        ],
+        [
+          "telur",
+          "蛋",
+          "名"
+        ],
+        [
+          "roti",
+          "麵包",
+          "名"
+        ],
+        [
+          "kue",
+          "蛋糕、糕點",
+          "名"
+        ],
+        [
+          "cokelat",
+          "巧克力",
+          "名"
+        ],
+        [
+          "kacang",
+          "花生、豆子",
+          "名"
+        ],
+        [
+          "daging",
+          "肉",
+          "名"
+        ],
+        [
+          "soto / sup",
+          "湯",
+          "名"
+        ],
+        [
+          "sarapan",
+          "早餐",
+          "名"
+        ],
+        [
+          "bubur",
+          "粥",
+          "名"
+        ],
+        [
+          "lontong",
+          "米糕",
+          "名"
+        ],
+        [
+          "merica",
+          "胡椒",
+          "名"
+        ],
+        [
+          "gula",
+          "糖",
+          "名"
+        ],
+        [
+          "garam",
+          "鹽",
+          "名"
+        ],
+        [
+          "kecap",
+          "甜醬油",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "c",
+      "h": "地方・建築",
+      "w": [
+        [
+          "restoran",
+          "餐廳",
+          "名"
+        ],
+        [
+          "dapur",
+          "廚房",
+          "名"
+        ],
+        [
+          "sekolah",
+          "學校",
+          "名"
+        ],
+        [
+          "gedung",
+          "建築物、大樓",
+          "名"
+        ],
+        [
+          "pasar",
+          "市場",
+          "名"
+        ],
+        [
+          "pasar malam",
+          "夜市",
+          "名"
+        ],
+        [
+          "W.C.",
+          "廁所（念 we-se）",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "c",
+      "h": "顏色・動物",
+      "w": [
+        [
+          "merah",
+          "紅色",
+          "形"
+        ],
+        [
+          "hitam",
+          "黑色",
+          "形"
+        ],
+        [
+          "putih",
+          "白色",
+          "形"
+        ],
+        [
+          "biru",
+          "藍色",
+          "形"
+        ],
+        [
+          "kuning",
+          "黃色",
+          "形"
+        ],
+        [
+          "hijau",
+          "綠色",
+          "形"
+        ],
+        [
+          "oranye",
+          "橘色",
+          "形"
+        ],
+        [
+          "ungu",
+          "紫色",
+          "形"
+        ],
+        [
+          "abu-abu",
+          "灰色",
+          "形"
+        ],
+        [
+          "kucing",
+          "貓",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "c",
+      "h": "物品・衣著",
+      "w": [
+        [
+          "surat",
+          "信",
+          "名"
+        ],
+        [
+          "koran",
+          "報紙",
+          "名"
+        ],
+        [
+          "gaun",
+          "洋裝",
+          "名"
+        ],
+        [
+          "salam",
+          "問候",
+          "名"
+        ],
+        [
+          "pekerjaan",
+          "工作（名詞）",
+          "名"
+        ],
+        [
+          "H.P.",
+          "手機（念 ha-pe）",
+          "名"
+        ],
+        [
+          "pensil",
+          "鉛筆",
+          "名"
+        ],
+        [
+          "pena",
+          "筆",
+          "名"
+        ],
+        [
+          "kacamata",
+          "眼鏡",
+          "名"
+        ],
+        [
+          "sabun",
+          "肥皂",
+          "名"
+        ],
+        [
+          "sepatu",
+          "鞋子",
+          "名"
+        ],
+        [
+          "celana",
+          "褲子",
+          "名"
+        ],
+        [
+          "pacar",
+          "男／女朋友",
+          "名"
+        ],
+        [
+          "budaya",
+          "文化",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "c",
+      "h": "醫療・健康",
+      "w": [
+        [
+          "dokter",
+          "醫生",
+          "名"
+        ],
+        [
+          "kedokteran",
+          "醫學",
+          "名"
+        ],
+        [
+          "kedokteran gigi",
+          "牙醫學",
+          "名"
+        ],
+        [
+          "farmasi",
+          "藥學",
+          "名"
+        ],
+        [
+          "perawat",
+          "護理師",
+          "名"
+        ],
+        [
+          "keperawatan",
+          "護理（學）",
+          "名"
+        ],
+        [
+          "sehat",
+          "健康的",
+          "形"
+        ],
+        [
+          "kesehatan",
+          "健康",
+          "名"
+        ],
+        [
+          "kesehatan masyarakat",
+          "公共衛生",
+          "名"
+        ],
+        [
+          "medis",
+          "醫療的",
+          "形"
+        ]
+      ]
+    },
+    {
+      "f": "c",
+      "h": "形容詞",
+      "w": [
+        [
+          "kuat",
+          "強壯",
+          "形"
+        ],
+        [
+          "kaya",
+          "有錢",
+          "形"
+        ],
+        [
+          "besar",
+          "大",
+          "形"
+        ],
+        [
+          "manis",
+          "甜",
+          "形"
+        ],
+        [
+          "panas",
+          "熱",
+          "形"
+        ],
+        [
+          "senang",
+          "開心",
+          "形"
+        ]
+      ]
+    },
+    {
+      "f": "c",
+      "h": "數字補充",
+      "w": [
+        [
+          "dua puluh satu",
+          "21",
+          "數"
+        ],
+        [
+          "dua puluh dua",
+          "22",
+          "數"
+        ]
+      ]
+    },
+    {
+      "f": "w",
+      "h": "價錢・費用",
+      "w": [
+        [
+          "harga grosir",
+          "批發價",
+          "名"
+        ],
+        [
+          "biaya hidup",
+          "生活費",
+          "名"
+        ],
+        [
+          "biaya kursus",
+          "學費（補習、課程）",
+          "名"
+        ],
+        [
+          "tarif",
+          "費用、費率（車資等）",
+          "名"
+        ],
+        [
+          "tarif taksi",
+          "計程車費",
+          "名"
+        ],
+        [
+          "ongkos kirim",
+          "郵費、運費",
+          "名"
+        ],
+        [
+          "kasih",
+          "給",
+          "動"
+        ],
+        [
+          "rupiah",
+          "印尼盾（貨幣）",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "w",
+      "h": "換錢・匯率",
+      "w": [
+        [
+          "tukar",
+          "換",
+          "動"
+        ],
+        [
+          "tempat",
+          "地方",
+          "名"
+        ],
+        [
+          "tempat tukar uang",
+          "換匯處",
+          "名"
+        ],
+        [
+          "kurs",
+          "匯率",
+          "名"
+        ],
+        [
+          "yang",
+          "的（…的那個）",
+          "連"
+        ],
+        [
+          "cari",
+          "找",
+          "動"
+        ],
+        [
+          "cari uang",
+          "賺錢",
+          "動"
+        ],
+        [
+          "baik",
+          "好",
+          "形"
+        ]
+      ]
+    },
+    {
+      "f": "w",
+      "h": "交通工具",
+      "w": [
+        [
+          "taksi",
+          "計程車",
+          "名"
+        ],
+        [
+          "sepeda motor",
+          "機車",
+          "名"
+        ],
+        [
+          "becak",
+          "三輪車",
+          "名"
+        ],
+        [
+          "ojek",
+          "機車計程車",
+          "名"
+        ],
+        [
+          "sepeda",
+          "腳踏車",
+          "名"
+        ],
+        [
+          "kapal",
+          "船",
+          "名"
+        ],
+        [
+          "angkot / mikrolet",
+          "箱型車（小巴）",
+          "名"
+        ],
+        [
+          "bajaj / bajai",
+          "嘟嘟車",
+          "名"
+        ],
+        [
+          "jalan kaki",
+          "走路",
+          "動"
+        ]
+      ]
+    },
+    {
+      "f": "w",
+      "h": "問路・方位",
+      "w": [
+        [
+          "perempatan",
+          "十字路口",
+          "名"
+        ],
+        [
+          "pertigaan",
+          "三叉路口",
+          "名"
+        ],
+        [
+          "kantor polisi",
+          "警察局",
+          "名"
+        ],
+        [
+          "hotel",
+          "飯店",
+          "名"
+        ],
+        [
+          "matahari",
+          "太陽（Hotel Matahari 太陽飯店）",
+          "名"
+        ],
+        [
+          "sebelah",
+          "邊、旁邊",
+          "名"
+        ],
+        [
+          "di sebelah kiri",
+          "在左邊",
+          "副"
+        ],
+        [
+          "di sebelah kanan",
+          "在右邊",
+          "副"
+        ],
+        [
+          "tepi",
+          "旁邊",
+          "名"
+        ],
+        [
+          "pinggir",
+          "旁邊",
+          "名"
+        ],
+        [
+          "utara",
+          "北方",
+          "名"
+        ],
+        [
+          "selatan",
+          "南方",
+          "名"
+        ],
+        [
+          "timur",
+          "東方",
+          "名"
+        ],
+        [
+          "barat",
+          "西方",
+          "名"
+        ],
+        [
+          "depan",
+          "前面",
+          "名"
+        ],
+        [
+          "belakang",
+          "後面",
+          "名"
+        ],
+        [
+          "dalam",
+          "裡面",
+          "名"
+        ],
+        [
+          "luar",
+          "外面",
+          "名"
+        ],
+        [
+          "seberang",
+          "對面",
+          "名"
+        ],
+        [
+          "tengah",
+          "中間",
+          "名"
+        ],
+        [
+          "atas",
+          "上面",
+          "名"
+        ],
+        [
+          "bawah",
+          "下面",
+          "名"
+        ],
+        [
+          "Apa yang bisa saya bantu?",
+          "有什麼我可以幫忙的嗎？",
+          "語"
+        ]
+      ]
+    },
+    {
+      "f": "w",
+      "h": "來印尼的目的",
+      "w": [
+        [
+          "mengapa",
+          "為什麼",
+          "疑"
+        ],
+        [
+          "kenapa",
+          "為什麼（口語）",
+          "疑"
+        ],
+        [
+          "dalam rangka apa",
+          "為了什麼事",
+          "疑"
+        ],
+        [
+          "rangka",
+          "計畫、框架",
+          "名"
+        ],
+        [
+          "urusan",
+          "事情",
+          "名"
+        ],
+        [
+          "Ada urusan apa?",
+          "有什麼事？",
+          "語"
+        ],
+        [
+          "urusan bisnis",
+          "商務",
+          "名"
+        ],
+        [
+          "untuk",
+          "為了",
+          "介"
+        ],
+        [
+          "bekerja",
+          "工作",
+          "動"
+        ],
+        [
+          "mengunjungi",
+          "拜訪",
+          "動"
+        ],
+        [
+          "saudara",
+          "親戚；兄弟姊妹",
+          "名"
+        ],
+        [
+          "mengunjungi saudara",
+          "拜訪親戚",
+          "動"
+        ],
+        [
+          "bahasa",
+          "語言",
+          "名"
+        ],
+        [
+          "bahasa Indonesia",
+          "印尼語",
+          "名"
+        ],
+        [
+          "Hai",
+          "嗨",
+          "語"
+        ],
+        [
+          "Bu",
+          "女士（Ibu 的簡稱）",
+          "名"
+        ]
+      ]
+    },
+    {
+      "f": "w",
+      "h": "印尼景點（主題十四）",
+      "w": [
+        [
+          "daerah",
+          "地區",
+          "名"
+        ],
+        [
+          "khusus",
+          "特別",
+          "形"
+        ],
+        [
+          "istimewa",
+          "特別",
+          "形"
+        ],
+        [
+          "ibukota",
+          "首都",
+          "名"
+        ],
+        [
+          "Daerah Khusus Ibukota Jakarta",
+          "雅加達首都特區（DKI Jakarta）",
+          "名"
+        ],
+        [
+          "Monumen Nasional (Monas)",
+          "獨立紀念碑",
+          "名"
+        ],
+        [
+          "Bundaran HI",
+          "印尼大飯店圓環",
+          "名"
+        ],
+        [
+          "Kota Tua",
+          "老城區",
+          "名"
+        ],
+        [
+          "Glodok",
+          "草埔（唐人街）",
+          "名"
+        ],
+        [
+          "Taman Mini",
+          "迷你公園",
+          "名"
+        ],
+        [
+          "pulau",
+          "島",
+          "名"
+        ],
+        [
+          "Pulau Seribu",
+          "千島群島",
+          "名"
+        ],
+        [
+          "Daerah Istimewa Yogyakarta",
+          "日惹特區",
+          "名"
+        ],
+        [
+          "Kota Pelajar",
+          "學生之城",
+          "名"
+        ],
+        [
+          "Kota Budaya",
+          "文化之城",
+          "名"
+        ],
+        [
+          "Jalan Malioboro",
+          "馬力歐波羅路",
+          "名"
+        ],
+        [
+          "Borobudur",
+          "婆羅浮屠佛塔",
+          "名"
+        ],
+        [
+          "Prambanan",
+          "普蘭巴南印度教寺廟群",
+          "名"
+        ],
+        [
+          "taman",
+          "公園、花園",
+          "名"
+        ],
+        [
+          "Taman Sari",
+          "皇家花園",
+          "名"
+        ],
+        [
+          "Gudeg",
+          "椰汁波羅蜜悶雞",
+          "名"
+        ],
+        [
+          "Batik",
+          "峇迪（蠟染）藝術",
+          "名"
+        ],
+        [
+          "Pulau Bali",
+          "峇里島",
+          "名"
+        ],
+        [
+          "Pura Ulun Danu",
+          "水神廟",
+          "名"
+        ],
+        [
+          "Tanah Lot",
+          "海神廟",
+          "名"
+        ],
+        [
+          "Jatiluwih",
+          "梯田",
+          "名"
+        ],
+        [
+          "gunung",
+          "山",
+          "名"
+        ],
+        [
+          "Gunung Agung",
+          "阿貢山（峇里島最神聖的山）",
+          "名"
+        ],
+        [
+          "Ubud",
+          "烏布（文化藝術中心）",
+          "名"
+        ],
+        [
+          "Kuta",
+          "庫塔（衝浪勝地）",
+          "名"
+        ]
+      ]
+    }
+  ],
+  "EX": [
+    [
+      "Taiwan",
+      "台灣",
+      "名"
+    ],
+    [
+      "kabar",
+      "消息、近況",
+      "名"
+    ],
+    [
+      "single",
+      "單身（英語借字）",
+      "形"
+    ],
+    [
+      "indah",
+      "美麗的、美好的",
+      "形"
+    ],
+    [
+      "mimpi",
+      "夢；做夢",
+      "動"
+    ],
+    [
+      "Indonesia",
+      "印尼",
+      "名"
+    ],
+    [
+      "orang Taiwan",
+      "台灣人",
+      "名"
+    ],
+    [
+      "orang Indonesia",
+      "印尼人",
+      "名"
+    ],
+    [
+      "bangun",
+      "起來、醒來",
+      "動"
+    ],
+    [
+      "tidur",
+      "睡覺",
+      "動"
+    ],
+    [
+      "siang",
+      "中午（約 11–15 點）",
+      "名"
+    ],
+    [
+      "malam",
+      "晚上",
+      "名"
+    ],
+    [
+      "pasar",
+      "市場",
+      "名"
+    ],
+    [
+      "rupiah",
+      "印尼盾（貨幣）",
+      "名"
+    ],
+    [
+      "puluh",
+      "十（幾十）",
+      "數"
+    ],
+    [
+      "belas",
+      "十（十幾）",
+      "數"
+    ],
+    [
+      "ratus",
+      "百",
+      "數"
+    ],
+    [
+      "ribu",
+      "千",
+      "數"
+    ],
+    [
+      "juta",
+      "百萬",
+      "數"
+    ]
+  ],
+  "LV": {
+    "saya": "A1",
+    "aku": "A1",
+    "kamu": "A1",
+    "dia": "A1",
+    "kita": "A1",
+    "kami": "A1",
+    "kalian": "A1",
+    "mereka": "A1",
+    "nasi": "A1",
+    "nasi goreng": "A1",
+    "mi / mie": "A1",
+    "bakso": "A1",
+    "tahu": "A1",
+    "tempe": "A1",
+    "sayur": "A1",
+    "ayam": "A1",
+    "sambal": "A1",
+    "es teh": "A1",
+    "kopi panas": "A1",
+    "susu": "A1",
+    "jus jeruk": "A1",
+    "baju": "A1",
+    "mobil": "A1",
+    "kereta api": "A1",
+    "rumah": "A1",
+    "rumah makan": "A1",
+    "rumah sakit": "A1",
+    "ayah": "A1",
+    "ibu": "A1",
+    "orang tua": "A1",
+    "orang asing": "A2",
+    "pintu": "A1",
+    "uang": "A1",
+    "buku": "A1",
+    "kamus": "A1",
+    "enak": "A1",
+    "cantik": "A1",
+    "apa": "A1",
+    "ini": "A1",
+    "itu": "A1",
+    "apakah": "A2",
+    "orang": "A1",
+    "tidak": "A1",
+    "gak": "A1",
+    "bukan": "A1",
+    "mau": "A1",
+    "ada": "A1",
+    "pertama": "A1",
+    "kedua": "A1",
+    "setengah": "A2",
+    "anak": "A1",
+    "hari": "A1",
+    "tanggal": "A1",
+    "minggu": "A1",
+    "bulan": "A1",
+    "tahun": "A1",
+    "minggu ini": "A1",
+    "bulan lalu": "A1",
+    "tahun depan": "A1",
+    "hari ini": "A1",
+    "besok": "A1",
+    "kemarin": "A1",
+    "tadi": "A1",
+    "sekarang": "A1",
+    "nanti": "A1",
+    "baru": "A2",
+    "sebentar": "A1",
+    "lagi": "A1",
+    "biasanya": "A1",
+    "kira-kira": "A2",
+    "berapa": "A1",
+    "jam": "A1",
+    "nomor": "A1",
+    "harga": "A1",
+    "berangkat": "A2",
+    "bangun tidur": "A2",
+    "pulang": "A1",
+    "kerja": "A1",
+    "sudah": "A1",
+    "kapan": "A1",
+    "akan": "A2",
+    "sampai": "A2",
+    "kota": "A1",
+    "pagi": "A1",
+    "sore": "A1",
+    "Senin": "A1",
+    "Selasa": "A1",
+    "Rabu": "A1",
+    "Kamis": "A1",
+    "Jumat": "A1",
+    "Sabtu": "A1",
+    "Minggu": "A1",
+    "Januari": "A1",
+    "Februari": "A1",
+    "Maret": "A1",
+    "April": "A1",
+    "Mei": "A1",
+    "Juni": "A1",
+    "Juli": "A1",
+    "Agustus": "A1",
+    "September": "A1",
+    "Oktober": "A1",
+    "November": "A1",
+    "Desember": "A1",
+    "nol": "A1",
+    "satu": "A1",
+    "dua": "A1",
+    "tiga": "A1",
+    "empat": "A1",
+    "lima": "A1",
+    "enam": "A1",
+    "tujuh": "A1",
+    "delapan": "A1",
+    "sembilan": "A1",
+    "sepuluh": "A1",
+    "sebelas": "A1",
+    "dua belas": "A1",
+    "tiga belas": "A1",
+    "empat belas": "A1",
+    "lima belas": "A1",
+    "enam belas": "A1",
+    "tujuh belas": "A1",
+    "delapan belas": "A1",
+    "sembilan belas": "A1",
+    "dua puluh": "A1",
+    "seratus": "A1",
+    "seribu": "A1",
+    "sejuta": "A1",
+    "-nya": "A2",
+    "biaya": "A2",
+    "ongkos": "B1",
+    "bisa": "A1",
+    "kurang": "A2",
+    "kalau": "A1",
+    "beli": "A1",
+    "banyak": "A1",
+    "murah": "A1",
+    "sedikit": "A1",
+    "lama": "A1",
+    "jauh": "A1",
+    "dari": "A1",
+    "sini": "A1",
+    "sana": "A1",
+    "ke": "A1",
+    "naik": "A1",
+    "bandara": "A2",
+    "harus": "A1",
+    "bus": "A1",
+    "pesawat": "A1",
+    "Bandung": "A2",
+    "lebih": "A2",
+    "paling": "A2",
+    "cepat": "A1",
+    "lambat": "A2",
+    "nyaman": "A2",
+    "bagus": "A1",
+    "bank": "A1",
+    "lewat": "A2",
+    "mana": "A1",
+    "jalan": "A1",
+    "lurus": "A2",
+    "belok": "A2",
+    "kiri": "A1",
+    "kanan": "A1",
+    "bantu": "A2",
+    "dibantu": "B1",
+    "pesan": "A2",
+    "goreng": "A1",
+    "sama": "A2",
+    "jus": "A1",
+    "jeruk": "A1",
+    "yang mana": "A2",
+    "pedas": "A1",
+    "makan": "A1",
+    "saja": "A1",
+    "pakai": "A1",
+    "ya": "A1",
+    "boleh": "A1",
+    "minta": "A1",
+    "sendok": "A2",
+    "garpu": "A2",
+    "dan": "A1",
+    "bon": "A2",
+    "tunggu": "A1",
+    "AC": "A2",
+    "rusak": "A2",
+    "masalah": "A2",
+    "makanan": "A1",
+    "segar": "A2",
+    "bayar": "A1",
+    "di": "A1",
+    "kasir": "A2",
+    "kartu kredit": "A2",
+    "tunai": "B1",
+    "uang tunai": "A2",
+    "sedang": "A1",
+    "mampir": "B1",
+    "dulu": "A2",
+    "lain": "A2",
+    "kali": "A2",
+    "lain kali": "A2",
+    "ayo": "A1",
+    "bareng": "A2",
+    "masih": "A2",
+    "kenyang": "A2",
+    "Anda": "A1",
+    "ia": "A2",
+    "Bapak / Pak": "A1",
+    "mas": "A2",
+    "mbak / embak": "A2",
+    "tuan": "B1",
+    "nyonya": "B1",
+    "dengan": "A1",
+    "lalu / kemudian": "A2",
+    "karena": "A2",
+    "soalnya": "B1",
+    "akhir": "A2",
+    "atau": "A1",
+    "ingin": "A2",
+    "juga": "A1",
+    "belum": "A1",
+    "memang": "B1",
+    "Silakan": "A1",
+    "Selamat pagi": "A1",
+    "Selamat siang": "A1",
+    "Selamat sore": "A1",
+    "Selamat malam": "A1",
+    "Selamat tidur": "A1",
+    "Selamat tinggal": "A2",
+    "Selamat jalan": "A2",
+    "Sampai jumpa": "A1",
+    "Selamat datang": "A1",
+    "Sama-sama": "A1",
+    "Terima kasih": "A1",
+    "Tidak tahu": "A1",
+    "Apa kabar?": "A1",
+    "Kabar baik": "A1",
+    "Kalau kamu?": "A1",
+    "Saya juga baik": "A1",
+    "Permisi": "A2",
+    "(Minta) maaf": "A1",
+    "Tidak apa-apa": "A1",
+    "Mimpi yang indah": "A2",
+    "Selamat ulang tahun": "A1",
+    "Selamat tahun baru": "A1",
+    "Selamat Hari Raya Idul Fitri": "A2",
+    "Assalamualaikum": "A2",
+    "Om swastiastu": "B1",
+    "Salam kenal": "A2",
+    "salaman": "B1",
+    "Aku suka kamu": "A1",
+    "Aku sayang kamu": "A2",
+    "Apa saja ＝ Terserah": "A2",
+    "Nama kamu / Anda siapa?": "A1",
+    "Nama saya …": "A1",
+    "umur": "A1",
+    "Berapa umur …?": "A1",
+    "… tahun": "A1",
+    "Berapa harga …?": "A1",
+    "siapa": "A1",
+    "Dari mana …?": "A1",
+    "… tinggal di mana?": "A1",
+    "… lahir di mana?": "A1",
+    "… orang mana?": "A1",
+    "di mana": "A1",
+    "ke mana": "A1",
+    "dari mana": "A1",
+    "Sudah makan belum?": "A1",
+    "Mau makan apa?": "A1",
+    "Saya mau …": "A1",
+    "Apa pekerjaanmu?": "A2",
+    "-mu": "A2",
+    "… kerja atau kuliah?": "A2",
+    "kuliah": "A2",
+    "jurusan": "A2",
+    "Sudah punya pacar belum?": "A1",
+    "Belum, masih single / jomblo": "A2",
+    "jomblo": "B1",
+    "Hobi kamu apa?": "A1",
+    "hobi": "A1",
+    "Bolehkah … bareng?": "A2",
+    "punya": "A1",
+    "suka": "A1",
+    "minum": "A1",
+    "menulis": "A1",
+    "membaca": "A1",
+    "duduk": "A1",
+    "masuk": "A1",
+    "bersekolah": "B1",
+    "cinta": "A2",
+    "sayang": "A2",
+    "belajar": "A1",
+    "bicara": "A1",
+    "pergi": "A1",
+    "tinggal": "A1",
+    "datang": "A1",
+    "berasal": "A2",
+    "lahir": "A2",
+    "nyanyi": "A2",
+    "tari": "A2",
+    "baca buku": "A1",
+    "ngobrol": "B1",
+    "jalan-jalan": "A1",
+    "berwisata": "A2",
+    "nonton film": "A2",
+    "main gitar": "A2",
+    "main HP": "A2",
+    "main bola": "A2",
+    "belanja": "A1",
+    "olahraga": "A1",
+    "melamun": "B1",
+    "apel": "A1",
+    "stroberi": "A1",
+    "tomat": "A1",
+    "pisang": "A1",
+    "air": "A1",
+    "kopi": "A1",
+    "es teler": "B1",
+    "minuman": "A1",
+    "telur": "A1",
+    "roti": "A1",
+    "kue": "A1",
+    "cokelat": "A1",
+    "kacang": "A2",
+    "daging": "A1",
+    "soto / sup": "A2",
+    "sarapan": "A1",
+    "bubur": "A2",
+    "lontong": "B1",
+    "merica": "A2",
+    "gula": "A1",
+    "garam": "A1",
+    "kecap": "A2",
+    "restoran": "A1",
+    "dapur": "A1",
+    "sekolah": "A1",
+    "gedung": "A2",
+    "pasar": "A1",
+    "pasar malam": "A2",
+    "W.C.": "A2",
+    "merah": "A1",
+    "hitam": "A1",
+    "putih": "A1",
+    "biru": "A1",
+    "kuning": "A1",
+    "hijau": "A1",
+    "oranye": "A2",
+    "ungu": "A2",
+    "abu-abu": "A2",
+    "kucing": "A1",
+    "surat": "A2",
+    "koran": "A2",
+    "gaun": "B1",
+    "salam": "A2",
+    "pekerjaan": "A2",
+    "H.P.": "A1",
+    "pensil": "A1",
+    "pena": "A2",
+    "kacamata": "A2",
+    "sabun": "A2",
+    "sepatu": "A1",
+    "celana": "A2",
+    "pacar": "A1",
+    "budaya": "B1",
+    "dokter": "A1",
+    "kedokteran": "B1",
+    "kedokteran gigi": "B1",
+    "farmasi": "B1",
+    "perawat": "A2",
+    "keperawatan": "B2",
+    "sehat": "A1",
+    "kesehatan": "B1",
+    "kesehatan masyarakat": "B2",
+    "medis": "B1",
+    "kuat": "A2",
+    "kaya": "A2",
+    "besar": "A1",
+    "manis": "A1",
+    "panas": "A1",
+    "senang": "A1",
+    "dua puluh satu": "A1",
+    "dua puluh dua": "A1",
+    "harga grosir": "B2",
+    "biaya hidup": "B1",
+    "biaya kursus": "B1",
+    "tarif": "B1",
+    "tarif taksi": "B1",
+    "ongkos kirim": "B1",
+    "kasih": "A2",
+    "rupiah": "A1",
+    "tukar": "A2",
+    "tempat": "A1",
+    "tempat tukar uang": "B1",
+    "kurs": "B1",
+    "yang": "A2",
+    "cari": "A1",
+    "cari uang": "A2",
+    "baik": "A1",
+    "taksi": "A1",
+    "sepeda motor": "A1",
+    "becak": "A2",
+    "ojek": "A2",
+    "sepeda": "A1",
+    "kapal": "A2",
+    "angkot / mikrolet": "B1",
+    "bajaj / bajai": "B1",
+    "jalan kaki": "A1",
+    "perempatan": "B1",
+    "pertigaan": "B1",
+    "kantor polisi": "A2",
+    "hotel": "A1",
+    "matahari": "A2",
+    "sebelah": "A2",
+    "di sebelah kiri": "A2",
+    "di sebelah kanan": "A2",
+    "tepi": "B1",
+    "pinggir": "B1",
+    "utara": "A2",
+    "selatan": "A2",
+    "timur": "A2",
+    "barat": "A2",
+    "depan": "A1",
+    "belakang": "A1",
+    "dalam": "A1",
+    "luar": "A1",
+    "seberang": "B1",
+    "tengah": "A2",
+    "atas": "A1",
+    "bawah": "A1",
+    "Apa yang bisa saya bantu?": "A2",
+    "mengapa": "A2",
+    "kenapa": "A1",
+    "dalam rangka apa": "B2",
+    "rangka": "B2",
+    "urusan": "B1",
+    "Ada urusan apa?": "B1",
+    "urusan bisnis": "B1",
+    "untuk": "A1",
+    "bekerja": "A1",
+    "mengunjungi": "B1",
+    "saudara": "A2",
+    "mengunjungi saudara": "B1",
+    "bahasa": "A1",
+    "bahasa Indonesia": "A1",
+    "Hai": "A1",
+    "Bu": "A1",
+    "daerah": "A2",
+    "khusus": "B1",
+    "istimewa": "B2",
+    "ibukota": "A2",
+    "Daerah Khusus Ibukota Jakarta": "B1",
+    "Monumen Nasional (Monas)": "B1",
+    "Bundaran HI": "B1",
+    "Kota Tua": "B1",
+    "Glodok": "B1",
+    "Taman Mini": "B1",
+    "pulau": "A2",
+    "Pulau Seribu": "B1",
+    "Daerah Istimewa Yogyakarta": "B1",
+    "Kota Pelajar": "B1",
+    "Kota Budaya": "B1",
+    "Jalan Malioboro": "B1",
+    "Borobudur": "B1",
+    "Prambanan": "B1",
+    "taman": "A2",
+    "Taman Sari": "B1",
+    "Gudeg": "B1",
+    "Batik": "B1",
+    "Pulau Bali": "A2",
+    "Pura Ulun Danu": "B1",
+    "Tanah Lot": "B1",
+    "Jatiluwih": "B1",
+    "gunung": "A2",
+    "Gunung Agung": "B1",
+    "Ubud": "B1",
+    "Kuta": "B1"
+  },
+  "OD": [
+    [
+      "b",
+      "這是什麼？",
+      "Apa ini?",
+      [
+        "Ini apa?"
+      ]
+    ],
+    [
+      "b",
+      "那是什麼？",
+      "Apa itu?",
+      [
+        "Itu apa?"
+      ]
+    ],
+    [
+      "b",
+      "你是台灣人嗎？",
+      "Apakah kamu orang Taiwan?",
+      [
+        "Kamu orang Taiwan tidak?",
+        "Kamu orang Taiwan gak?"
+      ]
+    ],
+    [
+      "b",
+      "你是印尼人嗎？",
+      "Kamu orang Indonesia tidak?",
+      [
+        "Apakah kamu orang Indonesia?",
+        "Kamu orang Indonesia gak?"
+      ]
+    ],
+    [
+      "b",
+      "我不是台灣人。",
+      "Saya bukan orang Taiwan."
+    ],
+    [
+      "b",
+      "我不是印尼人。",
+      "Saya bukan orang Indonesia."
+    ],
+    [
+      "b",
+      "不要",
+      "tidak mau",
+      [
+        "gak mau"
+      ]
+    ],
+    [
+      "b",
+      "沒有",
+      "tidak ada",
+      [
+        "gak ada"
+      ]
+    ],
+    [
+      "n",
+      "這個多少（錢）？",
+      "Ini berapa?"
+    ],
+    [
+      "n",
+      "價格多少？",
+      "Harganya berapa?"
+    ],
+    [
+      "n",
+      "幾號？",
+      "Nomor berapa?"
+    ],
+    [
+      "n",
+      "現在幾點？",
+      "Jam berapa sekarang?",
+      [
+        "Sekarang jam berapa?"
+      ]
+    ],
+    [
+      "n",
+      "火車幾點出發？",
+      "Jam berapa kereta api berangkat?"
+    ],
+    [
+      "n",
+      "你通常幾點起床？",
+      "Biasanya kamu bangun tidur jam berapa?"
+    ],
+    [
+      "n",
+      "幾點下班？",
+      "Jam berapa pulang kerja?"
+    ],
+    [
+      "n",
+      "你在這裡已經幾小時？",
+      "Kamu di sini sudah berapa jam?"
+    ],
+    [
+      "n",
+      "今天幾號？",
+      "Hari ini tanggal berapa?"
+    ],
+    [
+      "n",
+      "待會下午要去哪裡？",
+      "Mau ke mana nanti sore?",
+      [
+        "Nanti sore mau ke mana?"
+      ]
+    ],
+    [
+      "n",
+      "要去市區。",
+      "Mau ke kota."
+    ],
+    [
+      "n",
+      "你剛才早上吃了什麼？",
+      "Kamu makan apa tadi pagi?",
+      [
+        "Tadi pagi kamu makan apa?"
+      ]
+    ],
+    [
+      "n",
+      "你何時將會到？",
+      "Kapan kamu akan sampai?"
+    ],
+    [
+      "n",
+      "你何時出發？",
+      "Kapan kamu berangkat?"
+    ],
+    [
+      "n",
+      "你何時要去印尼？",
+      "Kapan kamu mau ke Indonesia?"
+    ],
+    [
+      "n",
+      "這個五千印尼盾。",
+      "Ini lima ribu rupiah.",
+      0,
+      1
+    ],
+    [
+      "n",
+      "價格是兩萬印尼盾。",
+      "Harganya dua puluh ribu rupiah.",
+      0,
+      1
+    ],
+    [
+      "n",
+      "現在早上十點。",
+      "Sekarang jam sepuluh pagi.",
+      0,
+      1
+    ],
+    [
+      "n",
+      "火車下午兩點出發。",
+      "Kereta api berangkat jam dua siang.",
+      0,
+      1
+    ],
+    [
+      "n",
+      "我通常早上六點起床。",
+      "Biasanya saya bangun jam enam pagi.",
+      0,
+      1
+    ],
+    [
+      "n",
+      "我下午五點下班。",
+      "Saya pulang kerja jam lima sore.",
+      0,
+      1
+    ],
+    [
+      "n",
+      "我在這裡已經兩小時了。",
+      "Saya di sini sudah dua jam.",
+      0,
+      1
+    ],
+    [
+      "n",
+      "今天是十一月二十六日。",
+      "Hari ini tanggal dua puluh enam November.",
+      0,
+      1
+    ],
+    [
+      "n",
+      "待會下午我要去市場。",
+      "Nanti sore saya mau ke pasar.",
+      [
+        "Saya mau ke pasar nanti sore."
+      ],
+      1
+    ],
+    [
+      "n",
+      "我今天早上吃了炒飯。",
+      "Tadi pagi saya makan nasi goreng.",
+      [
+        "Saya makan nasi goreng tadi pagi."
+      ],
+      1
+    ],
+    [
+      "n",
+      "我明天晚上會到。",
+      "Saya akan sampai besok malam.",
+      0,
+      1
+    ],
+    [
+      "n",
+      "我星期一出發。",
+      "Saya berangkat hari Senin.",
+      0,
+      1
+    ],
+    [
+      "n",
+      "我十二月要去印尼。",
+      "Saya mau ke Indonesia bulan Desember.",
+      0,
+      1
+    ],
+    [
+      "t",
+      "費用多少？",
+      "Biayanya berapa?"
+    ],
+    [
+      "t",
+      "車費多少？",
+      "Ongkosnya berapa?"
+    ],
+    [
+      "t",
+      "如果我買多，可以減價嗎？",
+      "Bisa kurang kalau saya beli banyak?"
+    ],
+    [
+      "t",
+      "可以便宜一點嗎？",
+      "Bisa murah sedikit?"
+    ],
+    [
+      "t",
+      "多久？",
+      "Berapa lama?"
+    ],
+    [
+      "t",
+      "多遠？",
+      "Berapa jauh?"
+    ],
+    [
+      "t",
+      "從這裡到那裡，搭什麼？",
+      "Dari sini ke sana naik apa?"
+    ],
+    [
+      "t",
+      "如果要去機場，應該搭什麼？",
+      "Kalau mau ke bandara, harus naik apa?"
+    ],
+    [
+      "t",
+      "你可以搭火車。",
+      "Kamu bisa naik kereta api."
+    ],
+    [
+      "t",
+      "你可以搭飛機。",
+      "Kamu bisa naik pesawat."
+    ],
+    [
+      "t",
+      "如果去萬隆，搭火車比較快。",
+      "Kalau ke Bandung, naik kereta api lebih cepat."
+    ],
+    [
+      "t",
+      "如果去萬隆，搭火車最舒適。",
+      "Kalau ke Bandung, naik kereta api paling nyaman."
+    ],
+    [
+      "t",
+      "如果要去銀行，經過哪裡？",
+      "Kalau mau ke bank, lewat mana?"
+    ],
+    [
+      "t",
+      "直走",
+      "Jalan lurus."
+    ],
+    [
+      "t",
+      "左轉",
+      "Belok kiri."
+    ],
+    [
+      "t",
+      "右轉",
+      "Belok kanan."
+    ],
+    [
+      "t",
+      "可以幫你什麼？",
+      "Bisa dibantu?"
+    ],
+    [
+      "l",
+      "我點一個炒飯和一杯柳橙汁。",
+      "Saya pesan nasi goreng satu sama jus jeruk satu."
+    ],
+    [
+      "l",
+      "哪一個不辣？",
+      "Yang mana tidak pedas?"
+    ],
+    [
+      "l",
+      "我只吃蔬菜。",
+      "Saya makan sayur saja."
+    ],
+    [
+      "l",
+      "不要加辣椒醬喔。",
+      "Gak pakai sambal ya.",
+      [
+        "Tidak pakai sambal ya."
+      ]
+    ],
+    [
+      "l",
+      "可以要湯匙和叉子嗎？",
+      "Boleh minta sendok dan garpu?"
+    ],
+    [
+      "l",
+      "請給我帳單。",
+      "Minta bon."
+    ],
+    [
+      "l",
+      "請稍候／等一下。",
+      "Tunggu sebentar."
+    ],
+    [
+      "l",
+      "冷氣已經壞了。",
+      "AC sudah rusak."
+    ],
+    [
+      "l",
+      "有什麼問題嗎？",
+      "Ada masalah apa?"
+    ],
+    [
+      "l",
+      "這食物不新鮮。",
+      "Makanan ini tidak segar."
+    ],
+    [
+      "l",
+      "應該在哪裡付錢？",
+      "Harus bayar di mana?"
+    ],
+    [
+      "l",
+      "在收銀處支付。",
+      "Bayar di kasir."
+    ],
+    [
+      "l",
+      "可以用信用卡付錢嗎？",
+      "Boleh bayar pakai kartu kredit?"
+    ],
+    [
+      "l",
+      "只能用現金付錢。",
+      "Bayar pakai uang tunai saja."
+    ],
+    [
+      "l",
+      "正在做什麼？",
+      "Sedang apa?",
+      [
+        "Lagi apa?"
+      ]
+    ],
+    [
+      "l",
+      "先來坐坐。",
+      "Mampir dulu."
+    ],
+    [
+      "l",
+      "下次好了。",
+      "Lain kali saja."
+    ],
+    [
+      "l",
+      "來一起吃！",
+      "Ayo makan bareng!"
+    ],
+    [
+      "l",
+      "還（仍然）飽。",
+      "Masih kenyang."
+    ],
+    [
+      "c",
+      "你好嗎？",
+      "Apa kabar?"
+    ],
+    [
+      "c",
+      "我很好。那你呢？",
+      "Kabar baik. Kalau kamu?"
+    ],
+    [
+      "c",
+      "我也很好。",
+      "Saya juga baik."
+    ],
+    [
+      "c",
+      "你叫什麼名字？",
+      "Nama kamu siapa?",
+      [
+        "Siapa nama kamu?"
+      ]
+    ],
+    [
+      "c",
+      "吃過了嗎？",
+      "Sudah makan belum?"
+    ],
+    [
+      "c",
+      "想吃什麼？",
+      "Mau makan apa?"
+    ],
+    [
+      "c",
+      "你的興趣是什麼？",
+      "Hobi kamu apa?"
+    ],
+    [
+      "c",
+      "有男／女朋友了嗎？",
+      "Sudah punya pacar belum?"
+    ],
+    [
+      "c",
+      "還沒，還是單身。",
+      "Belum, masih single."
+    ],
+    [
+      "c",
+      "你住在哪裡？",
+      "Kamu tinggal di mana?"
+    ],
+    [
+      "c",
+      "你在哪裡出生？",
+      "Kamu lahir di mana?"
+    ],
+    [
+      "c",
+      "你是哪裡人？",
+      "Kamu orang mana?"
+    ],
+    [
+      "c",
+      "你工作還是讀大學？",
+      "Kamu kerja atau kuliah?"
+    ],
+    [
+      "c",
+      "沒關係。",
+      "Tidak apa-apa."
+    ],
+    [
+      "c",
+      "生日快樂",
+      "Selamat ulang tahun."
+    ],
+    [
+      "c",
+      "很高興認識你",
+      "Salam kenal."
+    ],
+    [
+      "w",
+      "多少？",
+      "Berapa?",
+      null
+    ],
+    [
+      "w",
+      "這個價錢多少？",
+      "Ini harganya berapa?",
+      [
+        "Berapa harganya ini?"
+      ]
+    ],
+    [
+      "w",
+      "費用多少？（用 tarif）",
+      "Tarifnya berapa?",
+      null
+    ],
+    [
+      "w",
+      "可以減（價）嗎？",
+      "Bisa kurang?",
+      null
+    ],
+    [
+      "w",
+      "如果我買兩個，可以便宜點嗎？",
+      "Bisa murah kalau saya beli dua?",
+      null
+    ],
+    [
+      "w",
+      "這多少錢，先生？",
+      "Ini harganya berapa, Pak?",
+      null
+    ],
+    [
+      "w",
+      "可以減一點嗎，先生？",
+      "Bisa kurang sedikit, Pak?",
+      null
+    ],
+    [
+      "w",
+      "可以，一點點。",
+      "Bisa, sedikit.",
+      [
+        "Ya, bisa, sedikit."
+      ]
+    ],
+    [
+      "w",
+      "如果買兩個，多少？",
+      "Kalau beli dua, berapa?",
+      null
+    ],
+    [
+      "w",
+      "我給你四萬五千印尼盾。",
+      "Saya kasih empat puluh lima ribu rupiah.",
+      null
+    ],
+    [
+      "w",
+      "我要換錢。",
+      "Saya mau tukar uang.",
+      null
+    ],
+    [
+      "w",
+      "我可以在哪裡換錢？",
+      "Saya bisa tukar uang di mana?",
+      null
+    ],
+    [
+      "w",
+      "你可以在換匯處換錢。",
+      "Kamu bisa tukar di tempat tukar uang.",
+      null
+    ],
+    [
+      "w",
+      "今天匯率多少？",
+      "Berapa kursnya hari ini?",
+      [
+        "Kursnya berapa hari ini?"
+      ]
+    ],
+    [
+      "w",
+      "匯率是 9,500 印尼盾。",
+      "Kursnya sembilan ribu lima ratus rupiah.",
+      null
+    ],
+    [
+      "w",
+      "我要找最好的匯率。",
+      "Saya mau cari kurs yang paling bagus.",
+      null
+    ],
+    [
+      "w",
+      "在市區的匯率比較好。",
+      "Kurs di kota lebih baik.",
+      null
+    ],
+    [
+      "w",
+      "哪裡有最好的匯率？",
+      "Di mana kurs yang paling bagus?",
+      null
+    ],
+    [
+      "w",
+      "這裡的匯率最好。",
+      "Kurs di sini paling bagus.",
+      null
+    ],
+    [
+      "w",
+      "這裡的匯率比較好。",
+      "Kurs di sini lebih bagus.",
+      null
+    ],
+    [
+      "w",
+      "搭什麼（車）？",
+      "Naik apa?",
+      null
+    ],
+    [
+      "w",
+      "我走路去上學。",
+      "Saya jalan kaki ke sekolah.",
+      null
+    ],
+    [
+      "w",
+      "你可以走路去那裡。",
+      "Kamu bisa jalan kaki ke sana.",
+      null
+    ],
+    [
+      "w",
+      "如果要去萬隆，應該搭什麼車？",
+      "Kalau mau ke Bandung, harus naik apa?",
+      null
+    ],
+    [
+      "w",
+      "您可以搭火車。",
+      "Ibu bisa naik kereta api.",
+      null
+    ],
+    [
+      "w",
+      "從這裡到萬隆，搭火車要多久？",
+      "Dari sini ke Bandung naik kereta api berapa lama?",
+      null
+    ],
+    [
+      "w",
+      "兩個小時。",
+      "Dua jam.",
+      null
+    ],
+    [
+      "w",
+      "車票多少錢，先生？",
+      "Ongkosnya berapa, Pak?",
+      null
+    ],
+    [
+      "w",
+      "如果去萬隆，搭火車比較舒適。",
+      "Kalau ke Bandung, naik kereta api lebih nyaman.",
+      null
+    ],
+    [
+      "w",
+      "往哪裡走？",
+      "Lewat mana?",
+      null
+    ],
+    [
+      "w",
+      "不好意思，如果要去銀行，往哪裡走？",
+      "Permisi, kalau mau ke bank, lewat mana?",
+      null
+    ],
+    [
+      "w",
+      "直走到十字路口，左轉。",
+      "Jalan lurus sampai perempatan, belok kiri.",
+      null
+    ],
+    [
+      "w",
+      "直走到十字路口，右轉。",
+      "Jalan lurus sampai perempatan, belok kanan.",
+      null
+    ],
+    [
+      "w",
+      "直走到三叉路口，右轉。",
+      "Jalan lurus sampai pertigaan, belok kanan.",
+      null
+    ],
+    [
+      "w",
+      "警察局在左邊。",
+      "Kantor polisi ada di sebelah kiri.",
+      null
+    ],
+    [
+      "w",
+      "太陽飯店在右邊。",
+      "Hotel Matahari ada di sebelah kanan.",
+      null
+    ],
+    [
+      "w",
+      "銀行在左邊。",
+      "Bank ada di sebelah kiri.",
+      null
+    ],
+    [
+      "w",
+      "在房子的上面",
+      "di atas rumah",
+      null
+    ],
+    [
+      "w",
+      "在路的對面",
+      "di seberang jalan",
+      null
+    ],
+    [
+      "w",
+      "不好意思，先生。",
+      "Permisi, Pak.",
+      null
+    ],
+    [
+      "w",
+      "有什麼我可以幫忙的嗎？",
+      "Apa yang bisa saya bantu?",
+      null
+    ],
+    [
+      "w",
+      "有什麼可以幫忙的嗎？（用 dibantu）",
+      "Apa yang bisa dibantu?",
+      null
+    ],
+    [
+      "w",
+      "您為什麼來印尼？",
+      "Mengapa Anda datang ke Indonesia?",
+      [
+        "Kenapa Anda datang ke Indonesia?"
+      ]
+    ],
+    [
+      "w",
+      "您是為了什麼事來印尼？",
+      "Dalam rangka apa Anda datang ke Indonesia?",
+      [
+        "Ada urusan apa Anda datang ke Indonesia?"
+      ]
+    ],
+    [
+      "w",
+      "我來印尼是為了旅遊。",
+      "Saya datang ke Indonesia untuk berwisata.",
+      null
+    ],
+    [
+      "w",
+      "我來印尼是為了工作。",
+      "Saya datang ke Indonesia untuk bekerja.",
+      null
+    ],
+    [
+      "w",
+      "我來印尼是為了唸書。",
+      "Saya datang ke Indonesia untuk belajar.",
+      null
+    ],
+    [
+      "w",
+      "我來印尼是為了拜訪親戚。",
+      "Saya datang ke Indonesia untuk mengunjungi saudara.",
+      null
+    ],
+    [
+      "w",
+      "我來印尼是為了商務。",
+      "Saya datang ke Indonesia untuk urusan bisnis.",
+      null
+    ],
+    [
+      "w",
+      "我來旅遊的。",
+      "Saya datang untuk berwisata.",
+      null
+    ],
+    [
+      "w",
+      "很好，您呢？",
+      "Kabar baik. Kalau Bu?",
+      null
+    ],
+    [
+      "w",
+      "也很好。",
+      "Baik juga.",
+      null
+    ],
+    [
+      "w",
+      "你為什麼來台灣？",
+      "Mengapa kamu datang ke Taiwan?",
+      [
+        "Kenapa kamu datang ke Taiwan?"
+      ]
+    ],
+    [
+      "w",
+      "為了賺錢。",
+      "Untuk cari uang.",
+      null
+    ],
+    [
+      "w",
+      "你為什麼學印尼語？",
+      "Kenapa kamu belajar bahasa Indonesia?",
+      [
+        "Mengapa kamu belajar bahasa Indonesia?"
+      ]
+    ],
+    [
+      "w",
+      "為了去印尼旅遊。",
+      "Untuk berwisata ke Indonesia.",
+      null
+    ]
+  ]
+}
