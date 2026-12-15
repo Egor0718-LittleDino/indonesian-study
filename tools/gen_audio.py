@@ -3,21 +3,22 @@
 
 特色：
 - 單字與短詞（<=3詞）使用 rate="-8%" 清晰咬字；句子使用 rate="-4%" 自然雅加達腔調。
-- 只補錄缺少的音檔（以 SHA-1 16 碼命名），並清理不再需要的舊檔。
-- 同時把 36 個數字基本詞打包成輕量 audio/nums.json，供 1–1,000,000 動態數字流暢組裝發音。
+- 依語意自動分類至 audio/{numbers,vocab/a1..b2,examples/a1..b2,sentences,grammar,affixes,system}/。
+- 錄製後自動進行「零重新編碼無損尾端靜音裁切」（保留 120ms 自然尾韻），在不改變音質下縮減近 30% 體積。
+- 只補錄缺少的音檔，並自動清理不再需要的舊檔。
 """
 import asyncio
-import base64
 import json
 import os
 import sys
 
 import edge_tts
 
+from optimize_audio import trim_mp3_trailing_silence
+
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DATA = os.path.join(ROOT, "web", "indonesian", "data", "audio_jobs.json")
-CLIPS = os.path.join(ROOT, "web", "indonesian", "audio", "clips")
-NUMS_OUT = os.path.join(ROOT, "web", "indonesian", "audio", "nums.json")
+AUDIO_DIR = os.path.join(ROOT, "web", "indonesian", "audio")
 CONCURRENCY = int(os.environ.get("TTS_CONCURRENCY", "10"))
 
 
@@ -27,10 +28,15 @@ async def record_one(sem, voice_name, item, path, stats):
     async with sem:
         for attempt in range(5):
             try:
+                os.makedirs(os.path.dirname(path), exist_ok=True)
                 tmp = path + ".part"
                 await edge_tts.Communicate(text, voice_name, rate=rate).save(tmp)
-                if os.path.getsize(tmp) < 600:
+                raw = open(tmp, "rb").read()
+                if len(raw) < 600:
                     raise RuntimeError("MP3 過小，重試")
+                trimmed = trim_mp3_trailing_silence(raw)
+                with open(tmp, "wb") as fh:
+                    fh.write(trimmed)
                 os.replace(tmp, path)
                 stats["ok"] += 1
                 if stats["ok"] % 100 == 0:
@@ -47,37 +53,35 @@ async def main():
     spec = json.load(open(DATA, encoding="utf-8"))
     voice_name = spec["voiceName"]
     jobs = spec["jobs"]
-    num_blocks = set(spec.get("numBlocks", []))
-    os.makedirs(CLIPS, exist_ok=True)
+    os.makedirs(AUDIO_DIR, exist_ok=True)
 
-    want = {item["h"] + ".mp3": item for item in jobs}
+    want = {}
+    for item in jobs:
+        rel = item["f"].replace("/", os.sep)
+        full = os.path.normpath(os.path.join(AUDIO_DIR, rel))
+        want[full] = item
+
     removed = 0
-    for f in os.listdir(CLIPS):
-        if f.endswith(".mp3") and f not in want:
-            os.remove(os.path.join(CLIPS, f))
-            removed += 1
+    for root, dirs, files in os.walk(AUDIO_DIR, topdown=False):
+        for fn in files:
+            fp = os.path.normpath(os.path.join(root, fn))
+            if fn.endswith(".mp3") and fp not in want:
+                os.remove(fp)
+                removed += 1
+        for d in dirs:
+            dp = os.path.join(root, d)
+            if os.path.isdir(dp) and not os.listdir(dp):
+                os.rmdir(dp)
 
-    todo = [(fname, item) for fname, item in want.items() if not os.path.exists(os.path.join(CLIPS, fname))]
+    todo = [(full, item) for full, item in want.items() if not os.path.exists(full)]
     print(f"清單 {len(want)} 段（聲音 {voice_name}），已有 {len(want) - len(todo)}，需錄 {len(todo)}，刪除舊檔 {removed}", flush=True)
 
     stats = {"ok": 0, "todo": len(todo), "fail": []}
     sem = asyncio.Semaphore(CONCURRENCY)
-    await asyncio.gather(*(record_one(sem, voice_name, item, os.path.join(CLIPS, fname), stats) for fname, item in todo))
+    await asyncio.gather(*(record_one(sem, voice_name, item, full, stats) for full, item in todo))
     print(f"錄製完成 {stats['ok']}，失敗 {len(stats['fail'])}", flush=True)
     for t, e in stats["fail"][:20]:
         print("  失敗：", t, e)
-
-    # 打包 36 個數字基礎音檔至輕量 nums.json，供動態 1–1,000,000 數字聽力零延遲組裝播放
-    nums_pack = {}
-    for item in jobs:
-        if item["t"] in num_blocks:
-            fp = os.path.join(CLIPS, item["h"] + ".mp3")
-            if os.path.exists(fp):
-                with open(fp, "rb") as fh:
-                    nums_pack[item["t"]] = base64.b64encode(fh.read()).decode("ascii")
-    with open(NUMS_OUT, "w", encoding="utf-8") as fh:
-        json.dump(nums_pack, fh, ensure_ascii=False, separators=(",", ":"))
-    print(f"已產生 nums.json：{len(nums_pack)}/{len(num_blocks)} 個數字積木", flush=True)
 
     if todo and stats["ok"] == 0:
         sys.exit(1)
