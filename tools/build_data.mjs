@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { EXTRA_VOCAB, EXTRA_VOCAB_2 } from './extra_vocab.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..', '..');
@@ -112,28 +113,42 @@ corpus.W.forEach((cat, ci) => {
   });
 });
 
-// Add medical extra words
+// Add medical extra words + expanded A1-B2 vocabulary (1,000+ words total)
 const medicalExamples = {};
-MEDICAL_EXTRA.forEach((cat) => {
-  cat.w.forEach(([word, meaning, pos, lv, exId, exZh, note]) => {
+const ALL_EXTRA = [
+  ...MEDICAL_EXTRA.map(c => ({ f: 'm', h: c.h, w: c.w })),
+  ...EXTRA_VOCAB,
+  ...EXTRA_VOCAB_2
+];
+ALL_EXTRA.forEach((cat, idx) => {
+  cat.w.forEach(([word, meaning, pos, lv, exId, exZh, customNote]) => {
     const key = word.trim();
-    medicalExamples[key] = [pos, exId, exZh, note];
+    const note = customNote || `${pos}（CEFR ${lv}）。收錄於「${SCOPES[cat.f] || cat.f}・${cat.h}」，搭配例句記憶更牢。`;
+    if (!medicalExamples[key]) medicalExamples[key] = [pos, exId, exZh, note];
     if (vocabMap.has(key)) {
       const existing = vocabMap.get(key);
-      if (!existing.fs.includes('m')) existing.fs.push('m');
+      if (!existing.fs.includes(cat.f)) existing.fs.push(cat.f);
       return;
     }
+    const wk = cat.f === 'm'
+      ? (lv === 'A1' || lv === 'A2' ? 14 : 15)
+      : cat.f === 'b' ? 2
+      : cat.f === 'n' ? 4
+      : cat.f === 't' ? 6
+      : cat.f === 'l' ? 8
+      : cat.f === 'w' ? 10
+      : (lv === 'A1' ? 11 : lv === 'A2' ? 12 : lv === 'B1' ? 13 : 16);
     const item = {
       e: key,
       m: meaning,
       pos,
       l: lv,
-      f: 'm',
-      fs: ['m'],
+      f: cat.f,
+      fs: [cat.f],
       cat: cat.h,
       exams: [],
       sup: 0,
-      w: lv === 'A1' || lv === 'A2' ? 14 : 15
+      w: wk
     };
     vocabMap.set(key, item);
     vocabList.push(item);
