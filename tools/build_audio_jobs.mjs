@@ -57,20 +57,25 @@ export function toSpokenIndonesian(raw) {
   if (SPOKEN_OVERRIDES[s]) return SPOKEN_OVERRIDES[s];
   // Remove CJK parenthetical annotations like (量詞), (天體), (含你)
   s = s.replace(/\s*[（(][^()（）]*[\u3400-\u9fff][^()（）]*[)）]/g, '');
-  // Replace ellipsis templates
+  // Replace ellipsis templates & em-dash pauses
   s = s.replace(/[…]+/g, ' ').replace(/\.{3,}/g, ' ');
+  s = s.replace(/\s*[—–]\s*/g, ' ');
   // Remove leading hyphen on suffixes
   s = s.replace(/^-+/, '');
   // Replace slash / equals separators with natural Indonesian pause
   s = s.replace(/\s*[\/＝=]\s*/g, ', ');
   // Remove remaining parentheses around optional Latin words
   s = s.replace(/[()]/g, '');
-  // Native Indonesian phonetic pronunciation for acronyms & abbreviations
+  // Native Indonesian phonetic pronunciation for acronyms, abbreviations & loanwords
   s = s.replace(/\bUGD\s*,\s*IGD\b/gi, 'i ge de');
   s = s.replace(/\bIGD\b/g, 'i ge de');
   s = s.replace(/\bUGD\b/g, 'u ge de');
   s = s.replace(/\bUSG\b/g, 'u es ge');
   s = s.replace(/\bATM\b/g, 'a te em');
+  s = s.replace(/\bSMA\b/g, 'es em a');
+  s = s.replace(/\bSRS\b/g, 'es er es');
+  s = s.replace(/\bmeN-?\b/g, 'me');
+  s = s.replace(/\bcheck-in\b/gi, 'cek in');
   s = s.replace(/\bQRIS\b/g, 'kris');
   s = s.replace(/\bWi-?Fi\b/gi, 'wai fai');
   s = s.replace(/\bW\.?\s*C\.?\b/g, 'we se');
@@ -85,6 +90,12 @@ export function toSpokenIndonesian(raw) {
 
 const VOICE_KEY = 'f';
 const VOICE_NAME = 'id-ID-GadisNeural';
+const STUDIO_VOICES = {
+  f: 'id-ID-GadisNeural',
+  m: 'id-ID-ArdiNeural'
+};
+const GEMINI_MODEL = 'gemini-3.8-flash-tts';
+const GEMINI_VOICES = ['Zephyr', 'Kore', 'Orus', 'Puck'];
 
 function clipHash(text) {
   return crypto.createHash('sha1').update(`${VOICE_KEY}|${text}`, 'utf8').digest('hex').slice(0, 16);
@@ -175,7 +186,52 @@ for (const [k, ex] of Object.entries(examples)) {
   }
 }
 
-// 4. All sentences (5 units, Q&A replies, 144 ordering sentences, extra dict)
+// 4. All sentences (5 units, Q&A replies, 144 ordering sentences, word tiles, splitSent tokens & extra dict)
+const DICT_SPLIT = {};
+const addDictSplit = (word) => {
+  const k = String(word || '').toLowerCase().replace(/[?!.,]/g, '').replace(/\s*\/\s*/g, '/').trim();
+  if (!k) return;
+  (DICT_SPLIT[k] = DICT_SPLIT[k] || []).push(word);
+  if (k.includes('/')) {
+    String(word).split('/').map(x => x.trim()).filter(Boolean).forEach(o => {
+      const kk = o.toLowerCase().replace(/[?!.,]/g, '').trim();
+      if (kk) (DICT_SPLIT[kk] = DICT_SPLIT[kk] || []).push(o);
+    });
+  }
+};
+for (const w of vocab) addDictSplit(w.e);
+for (const x of (sentences.extraDict || [])) addDictSplit(x[0]);
+if (DICT_SPLIT['mi/mie']) DICT_SPLIT['mi'] = DICT_SPLIT['mie'] = DICT_SPLIT['mi/mie'];
+
+function extractSplitTokens(sent) {
+  const t = String(sent || '').replace(/[?!.,()＝=\/]/g, ' ').split(/\s+/).filter(Boolean);
+  const out = [];
+  for (let i = 0; i < t.length;) {
+    let hit = null;
+    for (let n = 3; n >= 1 && !hit; n--) {
+      if (i + n > t.length) continue;
+      const k = t.slice(i, i + n).join(' ').toLowerCase();
+      if (DICT_SPLIT[k]) hit = [DICT_SPLIT[k][0], n];
+    }
+    if (hit) { out.push(hit[0]); i += hit[1]; continue; }
+    const w = t[i], lw = w.toLowerCase();
+    if (lw.endsWith('nya') && DICT_SPLIT[lw.slice(0, -3)]) {
+      out.push(DICT_SPLIT[lw.slice(0, -3)][0], '-nya');
+      i++;
+      continue;
+    }
+    out.push(w);
+    i++;
+  }
+  return out;
+}
+
+const hasCaseVariant = (raw) => {
+  const s = toSpokenIndonesian(raw);
+  if (!s) return true;
+  return jobsMap.has(s) || jobsMap.has(s.toLowerCase()) || jobsMap.has(s.charAt(0).toUpperCase() + s.slice(1));
+};
+
 for (const u of sentences.units) {
   for (const q of u.q) {
     addText(q[0], 'sentences');
@@ -187,6 +243,25 @@ for (const o of sentences.order) {
   if (Array.isArray(o[3])) o[3].forEach(alt => addText(alt, 'sentences'));
 }
 for (const x of (sentences.extraDict || [])) addText(x[0], 'sentences');
+
+// Ensure 100% of clickable word tiles & splitSent breakdown tokens in practice.html have dedicated clips
+for (const u of sentences.units) {
+  for (const q of u.q) {
+    for (const tok of extractSplitTokens(q[0])) if (!hasCaseVariant(tok)) addText(tok, 'sentences');
+    if (q[2]) for (const tok of extractSplitTokens(q[2])) if (!hasCaseVariant(tok)) addText(tok, 'sentences');
+  }
+}
+for (const o of sentences.order) {
+  const allSents = [o[2], ...(Array.isArray(o[3]) ? o[3] : [])];
+  for (const s of allSents) {
+    for (const tok of s.replace(/[?.!,]/g, ' ').split(/\s+/).filter(Boolean)) {
+      if (!hasCaseVariant(tok)) addText(tok, 'sentences');
+    }
+    for (const tok of extractSplitTokens(s)) {
+      if (!hasCaseVariant(tok)) addText(tok, 'sentences');
+    }
+  }
+}
 
 // 5. All grammar examples, filled cloze sentences, and filled contrast sentences
 for (const g of grammar.cards) addText(g.id_ex, 'grammar');
@@ -224,6 +299,9 @@ for (const j of jobs) {
 const payload = {
   voiceKey: VOICE_KEY,
   voiceName: VOICE_NAME,
+  voices: STUDIO_VOICES,
+  geminiModel: GEMINI_MODEL,
+  geminiVoices: GEMINI_VOICES,
   dirs: AUDIO_DIRS,
   numBlocks: NUM_BLOCKS,
   jobs
@@ -239,7 +317,10 @@ for (const j of byHash) {
   filesIndex[j.h] = [DIR_INDEX.get(j.c), j.s];
 }
 const indexPayload = {
-  v: 2,
+  v: 3,
+  voices: Object.keys(STUDIO_VOICES),
+  geminiModel: GEMINI_MODEL,
+  geminiVoices: GEMINI_VOICES,
   dirs: AUDIO_DIRS,
   nums: NUM_BLOCKS,
   files: filesIndex

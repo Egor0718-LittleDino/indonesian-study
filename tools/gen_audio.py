@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""使用微軟標準印尼語神經語音（id-ID-GadisNeural）預錄所有單字、例句、文法與詞綴音檔。
+"""使用微軟標準印尼語神經語音（雙聲道：女聲 id-ID-GadisNeural + 男聲 id-ID-ArdiNeural）預錄全站所有音檔。
 
 特色：
 - 單字與短詞（<=3詞）使用 rate="-8%" 清晰咬字；句子使用 rate="-4%" 自然雅加達腔調。
-- 依語意自動分類至 audio/{numbers,vocab/a1..b2,examples/a1..b2,sentences,grammar,affixes,system}/。
+- 依人聲與語意自動分類至 audio/{f,m}/{numbers,vocab/a1..b2,examples/a1..b2,sentences,grammar,affixes,system}/。
 - 錄製後自動進行「零重新編碼無損尾端靜音裁切」（保留 120ms 自然尾韻），在不改變音質下縮減近 30% 體積。
-- 只補錄缺少的音檔，並自動清理不再需要的舊檔。
+- 僅增量補錄缺檔，並清理不再需要的舊檔（保留 audio/gemini/ 示範音檔）。
 """
 import asyncio
 import json
@@ -19,7 +19,7 @@ from optimize_audio import trim_mp3_trailing_silence
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DATA = os.path.join(ROOT, "web", "indonesian", "data", "audio_jobs.json")
 AUDIO_DIR = os.path.join(ROOT, "web", "indonesian", "audio")
-CONCURRENCY = int(os.environ.get("TTS_CONCURRENCY", "10"))
+CONCURRENCY = int(os.environ.get("TTS_CONCURRENCY", "12"))
 
 
 async def record_one(sem, voice_name, item, path, stats):
@@ -44,46 +44,57 @@ async def record_one(sem, voice_name, item, path, stats):
                 return
             except Exception as e:  # noqa: BLE001
                 if attempt == 4:
-                    stats["fail"].append((text, str(e)[:120]))
+                    stats["fail"].append((voice_name, text, str(e)[:120]))
                     return
                 await asyncio.sleep(1.5 * (attempt + 1))
 
 
 async def main():
     spec = json.load(open(DATA, encoding="utf-8"))
-    voice_name = spec["voiceName"]
+    voices = spec.get("voices") or {spec.get("voiceKey", "f"): spec["voiceName"]}
     jobs = spec["jobs"]
     os.makedirs(AUDIO_DIR, exist_ok=True)
 
     want = {}
-    for item in jobs:
-        rel = item["f"].replace("/", os.sep)
-        full = os.path.normpath(os.path.join(AUDIO_DIR, rel))
-        want[full] = item
+    for vkey, vname in voices.items():
+        for item in jobs:
+            rel = item["f"].replace("/", os.sep)
+            full = os.path.normpath(os.path.join(AUDIO_DIR, vkey, rel))
+            want[full] = (vname, item)
 
+    gemini_dir = os.path.normpath(os.path.join(AUDIO_DIR, "gemini"))
     removed = 0
     for root, dirs, files in os.walk(AUDIO_DIR, topdown=False):
+        norm_root = os.path.normpath(root)
+        if norm_root == gemini_dir or norm_root.startswith(gemini_dir + os.sep):
+            continue
         for fn in files:
             fp = os.path.normpath(os.path.join(root, fn))
             if fn.endswith(".mp3") and fp not in want:
                 os.remove(fp)
                 removed += 1
         for d in dirs:
-            dp = os.path.join(root, d)
+            dp = os.path.normpath(os.path.join(root, d))
+            if dp == gemini_dir:
+                continue
             if os.path.isdir(dp) and not os.listdir(dp):
                 os.rmdir(dp)
 
-    todo = [(full, item) for full, item in want.items() if not os.path.exists(full)]
-    print(f"清單 {len(want)} 段（聲音 {voice_name}），已有 {len(want) - len(todo)}，需錄 {len(todo)}，刪除舊檔 {removed}", flush=True)
+    todo = [(full, vname, item) for full, (vname, item) in want.items() if not os.path.exists(full)]
+    print(
+        f"雙語音清單 {len(want)} 段（聲音 {', '.join(f'{k}={v}' for k, v in voices.items())}），"
+        f"已有 {len(want) - len(todo)}，需錄 {len(todo)}，刪除舊檔 {removed}",
+        flush=True,
+    )
 
     stats = {"ok": 0, "todo": len(todo), "fail": []}
     sem = asyncio.Semaphore(CONCURRENCY)
-    await asyncio.gather(*(record_one(sem, voice_name, item, full, stats) for full, item in todo))
+    await asyncio.gather(*(record_one(sem, vname, item, full, stats) for full, vname, item in todo))
     print(f"錄製完成 {stats['ok']}，失敗 {len(stats['fail'])}", flush=True)
-    for t, e in stats["fail"][:20]:
-        print("  失敗：", t, e)
+    for vn, t, e in stats["fail"][:20]:
+        print("  失敗：", vn, t, e)
 
-    if todo and stats["ok"] == 0:
+    if todo and stats["fail"]:
         sys.exit(1)
 
 
