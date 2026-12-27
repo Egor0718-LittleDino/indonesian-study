@@ -88,7 +88,8 @@ corpus.W.forEach((cat, ci) => {
   cat.w.forEach(([word, meaning, pos]) => {
     const key = word.trim();
     const lv = corpus.LV[key] || 'A1';
-    const exam = corpus.EXAM[cat.f] || '';
+    const rawExam = corpus.EXAM[cat.f] || '';
+    const exam = rawExam ? '12/31期末考' : '';
     const week = assignWeek(cat.f, ci, lv);
     if (vocabMap.has(key)) {
       const existing = vocabMap.get(key);
@@ -381,14 +382,14 @@ const addDays = (d, n) => {
   return x.toISOString().slice(0, 10);
 };
 const PLAN_RAW = [
-  { n: 1, ph: 'P1｜A1 入門與 12/3 期中基礎', v: '人稱代名詞、食物、飲料、基本句型', g: ['A1-G01', 'A1-G02', 'A1-G03', 'A1-G04', 'A1-G05'], drill: '基本句型連連看＋排序 10 題', listen: '數字聽力 1–20（10 題）' },
-  { n: 2, ph: 'P1｜A1 入門與 12/3 期中基礎', v: '人・物・地方、形容詞、疑問句關鍵字', g: ['A1-G06'], drill: '基本單元全組連連看＋中文選印尼語 20 題', listen: '單字聽音選中文（A1）15 題' },
-  { n: 3, ph: 'P1｜A1 入門與 12/3 期中基礎', v: '數字 0–百萬、日期、星期、月份、時間點', g: ['A1-G07', 'A1-G08'], drill: '數字時間（對中文＋對印尼語回答）連連看', listen: '數字聽力 21–100 與百位（20 題）' },
-  { n: 4, ph: 'P1｜A1 入門與 12/3 期中基礎', v: '時間副詞、必考句型單字與 12/3 總複習', g: ['A1-G09', 'A1-G10'], drill: '12/3 考試範圍排序特訓＋錯字本清零', listen: '數字聽力 千～百萬（15 題）' },
-  { n: 5, ph: 'P2｜A2 交通生活與 12/24 期末衝刺', v: '問價殺價、費用詞彙、助動詞與禮貌請求', g: ['A1-G11', 'A1-G12', 'A2-G01'], drill: '交通問路第 1–8 句連連看＋排序', listen: '單字聽音選中文（12/24 範圍）' },
-  { n: 6, ph: 'P2｜A2 交通生活與 12/24 期末衝刺', v: '交通工具、距離比較、問路轉彎方向', g: ['A2-G02', 'A2-G03'], drill: '交通問路全單元連連看＋例句填空 20 題', listen: '數字聽力全範圍隨機 15 題' },
-  { n: 7, ph: 'P2｜A2 交通生活與 12/24 期末衝刺', v: '餐廳點餐、口味要求、餐具與帳單', g: ['A2-G04', 'A2-G05'], drill: '生活單元第 1–10 句連連看＋排序', listen: '單字聽音選中文（生活單元）' },
-  { n: 8, ph: 'P2｜A2 交通生活與 12/24 期末衝刺', v: '抱怨狀況、付款方式、社交寒暄＋12/24 總檢', g: ['A2-G06', 'A2-G07'], drill: '12/24 全範圍排序＋文法易混辨析', listen: '生活＋交通單字聽力全測 20 題' },
+  { n: 1, ph: 'P1｜A1 入門與核心基礎', v: '人稱代名詞、食物、飲料、基本句型', g: ['A1-G01', 'A1-G02', 'A1-G03', 'A1-G04', 'A1-G05'], drill: '基本句型連連看＋排序 10 題', listen: '數字聽力 1–20（10 題）' },
+  { n: 2, ph: 'P1｜A1 入門與核心基礎', v: '人・物・地方、形容詞、疑問句關鍵字', g: ['A1-G06'], drill: '基本單元全組連連看＋中文選印尼語 20 題', listen: '單字聽音選中文（A1）15 題' },
+  { n: 3, ph: 'P1｜A1 入門與核心基礎', v: '數字 0–百萬、日期、星期、月份、時間點', g: ['A1-G07', 'A1-G08'], drill: '數字時間（對中文＋對印尼語回答）連連看', listen: '數字聽力 21–100 與百位（20 題）' },
+  { n: 4, ph: 'P1｜A1 入門與核心基礎', v: '時間副詞、必考句型單字與 A1 核心總複習', g: ['A1-G09', 'A1-G10'], drill: 'A1 核心句型排序特訓＋錯字本清零', listen: '數字聽力 千～百萬（15 題）' },
+  { n: 5, ph: 'P2｜A2 交通問路與生活實戰', v: '問價殺價、費用詞彙、助動詞與禮貌請求', g: ['A1-G11', 'A1-G12', 'A2-G01'], drill: '交通問路第 1–8 句連連看＋排序', listen: '單字聽音選中文（A2 交通生活）' },
+  { n: 6, ph: 'P2｜A2 交通問路與生活實戰', v: '交通工具、距離比較、問路轉彎方向', g: ['A2-G02', 'A2-G03'], drill: '交通問路全單元連連看＋例句填空 20 題', listen: '數字聽力全範圍隨機 15 題' },
+  { n: 7, ph: 'P2｜A2 交通問路與生活實戰', v: '餐廳點餐、口味要求、餐具與帳單', g: ['A2-G04', 'A2-G05'], drill: '生活單元第 1–10 句連連看＋排序', listen: '單字聽音選中文（生活單元）' },
+  { n: 8, ph: 'P2｜A2 交通問路與生活實戰', v: '抱怨狀況、付款方式、社交寒暄＋A2 生活總檢', g: ['A2-G06', 'A2-G07'], drill: 'A2 交通生活全範圍排序＋文法易混辨析', listen: '生活＋交通單字聽力全測 20 題' },
   { n: 9, ph: 'P3｜旅遊實戰・課堂筆記與詞綴入門', v: '旅遊課本 W14：換匯、殺價、交通與問路', g: ['A2-G08', 'A2-G09'], drill: '旅遊課本前半連連看＋排序 15 題', listen: '大額印尼盾（千～百萬）聽力特訓' },
   { n: 10, ph: 'P3｜旅遊實戰・課堂筆記與詞綴入門', v: '旅遊課本 W14：入境目的、雅加達／日惹／峇里島景點', g: ['A2-G10'], drill: '旅遊課本全單元排序＋例句填空', listen: '旅遊課本 W14 單字聽音選中文' },
   { n: 11, ph: 'P3｜旅遊實戰・課堂筆記與詞綴入門', v: '課堂筆記：問候、自我介紹、稱呼與常用動詞', g: ['B1-G01', 'B1-G02', 'B1-G03'], drill: '詞綴變化大全（meN-／ber-／di-）測驗 15 題', listen: '課堂筆記問答句子聽讀跟念' },
@@ -412,14 +413,19 @@ const plan = PLAN_RAW.map((p, idx) => {
 // Sentences payload (100% of original U, OD, EX, F, EXAM preserved)
 const sentences = {
   scopes: SCOPES,
-  exams: corpus.EXAM,
-  units: corpus.U.filter(u => !u.words).map((u) => ({
-    id: u.name === '基本句型' ? 'b' : u.name === '數字時間' ? 'n' : u.name === '交通問路' ? 't' : u.name === '生活' ? 'l' : 'w',
-    name: u.name,
-    date: u.date || '',
-    ans: !!u.ans,
-    q: u.q
-  })),
+  exams: { b: '12/31期末考', n: '12/31期末考', t: '12/31期末考', l: '12/31期末考' },
+  scopeLevels: { b: 'A1', n: 'A1', t: 'A2', l: 'A2', c: 'A1–A2', w: 'A2' },
+  units: corpus.U.filter(u => !u.words).map((u) => {
+    const id = u.name === '基本句型' ? 'b' : u.name === '數字時間' ? 'n' : u.name === '交通問路' ? 't' : u.name === '生活' ? 'l' : 'w';
+    return {
+      id,
+      name: u.name,
+      l: (id === 'b' || id === 'n') ? 'A1' : 'A2',
+      date: u.date ? '12/31期末考' : '',
+      ans: !!u.ans,
+      q: u.q
+    };
+  }),
   order: corpus.OD,
   extraDict: corpus.EX
 };
@@ -433,8 +439,8 @@ grammar.cards.forEach(g => { grammarCounts[g.l] = (grammarCounts[g.l] || 0) + 1;
 const meta = {
   title: '印尼語學習站',
   subtitle: '115-1 初級醫用印尼語・A1–B2 系統化學習',
-  exam_mid: '2026-12-03',
-  exam_final: '2026-12-24',
+  exam_final: '2026-12-31',
+  exam_final_vocab: vocabList.filter(w => Array.isArray(w.exams) && w.exams.length).length,
   target_date: '2027-03-28',
   weeks: plan.length,
   vocab: vocabCounts,
